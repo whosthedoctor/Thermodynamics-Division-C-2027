@@ -19,3 +19,11 @@ Big design decisions, newest at the bottom. Each entry: date, decision, why, alt
 - Rejected: 3-panel (better only at 55+ cm), straight funnel, cup on stand, clear film over the opening (loses ~9% light for a smaller convection saving), insulation (gain changes only ~10% when losses double).
 - Prediction: home calibration table of gain vs bulb height and time with the same bulb type.
 - Status: design pick; not built, nothing bought. Lamp model still a guess — first real test calibrates it.
+
+## 2026-12-09 — Concept v2 picked: 3-band faceted CPC (replaces v1 5-panel square)
+- Correction: v1 only compared square shapes. Axisymmetric sim (docs/SIM-V1.md) shows round funnels beat square ones because a flat square wall only redirects light in one direction.
+- Pick: compound parabolic concentrator approximated by 3 stacked cone frusta (radii 8.00 / 11.98 / 13.99 / 14.86 cm at 0 / 10 / 20 / 30 cm). Each band unrolls flat → no mold.
+- Sim: 42.2 / 36.7 / 21.5% absorbed at bulb 40 / 50 / 65 cm vs v1 19.9 / 16.7 / 9.8% and straight cone 29.6 / 23.8 / 16.5%. Wins under wider lamp beam and lower reflectance too.
+- Rejected: paraboloid (worse than a cone and needs a mold), true curved CPC (only ~1 point better than 3 bands, needs a mold), 4+ bands (<1 point), clear lid (loses ~1 K), insulation.
+- BOM draft in docs/SIM-V1.md: device ~$47, test rig ~$48, ~$95 total (some prices unverified). Nothing bought.
+- Status: design pick; not built. Lamp model unmeasured — first test calibrates.
