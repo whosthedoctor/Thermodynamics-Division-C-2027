@@ -27,3 +27,7 @@ Big design decisions, newest at the bottom. Each entry: date, decision, why, alt
 - Rejected: paraboloid (worse than a cone and needs a mold), true curved CPC (only ~1 point better than 3 bands, needs a mold), 4+ bands (<1 point), clear lid (loses ~1 K), insulation.
 - BOM draft in docs/SIM-V1.md: device ~$47, test rig ~$48, ~$95 total (some prices unverified). Nothing bought.
 - Status: design pick; not built. Lamp model unmeasured — first test calibrates.
+
+## 2026-12-09 — 3D comparison diagram added (no design change)
+- viz/design-comparison-3d.html (Three.js) + docs/design-comparison.png: v1 square, paraboloid, straight cone and the 3-band CPC side by side with real ray paths from the sims (bulb 50 cm, sim/record_paths.py).
+- Sampled entering rays reaching the cup: square 35%, paraboloid 42%, cone 43%, 3-band CPC 67%. The rest bounce back out the top. Confirms the v2 pick.
