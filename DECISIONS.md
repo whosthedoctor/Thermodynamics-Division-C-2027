@@ -55,3 +55,6 @@ Big design decisions, newest at the bottom. Each entry: date, decision, why, alt
 - Calibration logging: DS18B20 probe on John's ESP32 (build/probe_logger/, compiles), home only.
 - BOM (Walmart, 2026-12-09): device $45.86 + rig $59.11 = $104.97 before tax; +$15.99 optional 2nd bulb. Not bought.
 - Templates: build/cpc-v2.1-templates-letter.pdf (17 Letter pages, 1:1).
+
+## 2026-12-10 — Root BOM.csv
+- Added BOM.csv at repo root (same content as build/BOM.csv). Walmart prices rechecked 2026-12-10, all in stock: device $45.86 + rig $59.15 = $105.01 before tax; +$15.77 optional 2nd bulb ($120.78). Changes vs 12-09: clamp light $23.00->$23.69, Feit bulb $12.95->$12.30, Satco $15.99->$15.77. Not bought.
