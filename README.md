@@ -5,7 +5,7 @@ Device for the build portion of Science Olympiad **Thermodynamics C (2027)**: a 
 - Rules summary + sources: [docs/RULES.md](docs/RULES.md)
 - Design decisions (logged as they're made): [DECISIONS.md](DECISIONS.md)
 - Current concept: [docs/CONCEPT.md](docs/CONCEPT.md)
-- Bill of materials: [BOM.csv](BOM.csv) — $105.01 required before tax (Walmart, checked 2026-12-10)
+- Bill of materials: [BOM.csv](BOM.csv) — $116.01 required before tax (Walmart, checked 2026-12-10)
 - Build + test plan: [build/BUILD.md](build/BUILD.md)
 - Ray-trace sim: [sim/raytrace.py](sim/raytrace.py)
 
