@@ -58,3 +58,7 @@ Big design decisions, newest at the bottom. Each entry: date, decision, why, alt
 
 ## 2026-12-10 — Root BOM.csv
 - Added BOM.csv at repo root (same content as build/BOM.csv). Walmart prices rechecked 2026-12-10, all in stock: device $45.86 + rig $59.15 = $105.01 before tax; +$15.77 optional 2nd bulb ($120.78). Changes vs 12-09: clamp light $23.00->$23.69, Feit bulb $12.95->$12.30, Satco $15.99->$15.77. Not bought.
+
+## 2026-12-10 — No ESP32: manual probe thermometer
+- John has no ESP32 right now. DS18B20 + ESP32 logger replaced by ThermoPro TP-16 wired probe thermometer (Walmart $18.99, 1° resolution, ±1 °C, 40 in cable): read by hand at minutes 10–15 of each 15-min run. Same 12-run plan. build/probe_logger/ kept for later but not required.
+- BOM now $116.01 required before tax (rig $70.15); $131.78 with optional bulb.
