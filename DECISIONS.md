@@ -62,3 +62,10 @@ Big design decisions, newest at the bottom. Each entry: date, decision, why, alt
 ## 2026-12-10 — No ESP32: manual probe thermometer
 - John has no ESP32 right now. DS18B20 + ESP32 logger replaced by ThermoPro TP-16 wired probe thermometer (Walmart $18.99, 1° resolution, ±1 °C, 40 in cable): read by hand at minutes 10–15 of each 15-min run. Same 12-run plan. build/probe_logger/ kept for later but not required.
 - BOM now $116.01 required before tax (rig $70.15); $131.78 with optional bulb.
+
+## 2026-12-10 — Workbook rebuilt for TP-16 manual readings
+- Runs tab is now one row per 15-min run (12 probe + 3 no-probe), readings entered in °F at minutes 10–15; the sheet converts to °C gains. TP-16 reads whole °F, 1 °F = 0.56 °C.
+- New Gains tab expands each run into (height, time, gain, method) rows; Table means/counts average probe runs only, so no-probe runs can't pollute calibration.
+- Runs col N shows the probe offset for no-probe runs vs the probe Table mean.
+- Prediction tab: each bracketing corner now uses the measured value if present, else the sim prior for that corner (was all-or-nothing fallback to sim). Source row now reads Measured / Mixed / SIM ESTIMATE. Verified in LibreOffice with synthetic 50 cm data: Table 44.44/47.22/50.00/52.22/54.44/56.67 °C, 52 cm interpolates to 42.71 °C.
+- How to use rewritten for the TP-16 procedure.
