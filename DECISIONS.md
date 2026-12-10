@@ -39,3 +39,11 @@ Big design decisions, newest at the bottom. Each entry: date, decision, why, alt
 - Until a cell has measured runs, Prediction falls back to the sim estimate (true-CPC thermal model, 100 W downward assumed, interpolated between 40/50/65 cm x 10/15 min) and says so in the Source row. Sim numbers must never be brought as the prediction.
 - Biggest prediction risk is a different bulb brand than the calibration bulb: test two brands at home if possible.
 - Workbook: prediction/Thermo-C-2027-Calibration-Prediction.xlsx. Rules allow notes on PAPER only (no phone), so the filled Table is printed and the lookup is done by calculator at the event. Announced bulb wattage (100–125 W allowed) scales the gain proportionally — approximate; calibrate a 100 W bulb too if possible. Nothing built or bought.
+
+## 2026-12-09 — Feasibility review (proposals, pending John)
+- docs/FEASIBILITY.md. v2 as drawn is too tight for the 30 cm cube once board + tape + base are added.
+- Proposed v2.1: radii x0.98, height 29.5 cm (7.84/11.74/13.71/14.52 cm at 0/10/20/29.5). Sim 41.4/35.3/20.5% vs 42.2/36.7/21.5% at 40/50/65 cm. Small cost, guaranteed fit.
+- Panels: bottom band whole, middle + top bands split in halves (5 pieces) to fit 22x28 in board; full-size tiled templates instead of compass arcs.
+- Reflector: thick metallised PET or adhesive mirror film instead of emergency blanket (wrinkles).
+- Sleeve fixed to base, ~0.5 mm oversize.
+- Calibration: probe-in-water home runs logged every minute -> 12 runs instead of 72, plus a few no-probe runs for offset.
