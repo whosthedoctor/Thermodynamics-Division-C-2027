@@ -1,0 +1,38 @@
+# Build + test plan — v2.1 3-band faceted CPC
+
+Prices: Walmart (ZIP 63026), checked 2026-12-09 via Walmart's catalog. Nothing bought. See BOM.csv.
+
+| | Total |
+|---|---:|
+| Device | $45.86 |
+| Test rig | $59.11 |
+| **Required total** | **$104.97** (before tax) |
+| + optional 2nd bulb brand | $120.96 |
+
+Tools assumed owned: craft knife, steel ruler, tape measure, printer (templates), calculator, ESP32 + 4.7k resistor + jumpers.
+
+## Build (~3-4 h + overnight paint)
+1. Print `cpc-v2.1-templates-letter.pdf` at **Actual size**. Measure the 10 cm bar. Tape pages together, cut out 5 paper patterns.
+2. Stick mirror film onto poster board FLAT first (peel backing gradually, squeegee from the centre with a card). Then trace patterns on the board side and cut. Mirror = concave/inside face.
+3. Roll each band, overlap the tab, foil-tape the seam on the OUTSIDE. Bands 2 and 3: tape the two halves together first.
+4. Stack bands: bottom edge of each band butts the top edge of the one below; foil tape around the outside joint. Add an extra poster-board hoop over each joint for stiffness.
+5. Check: top OD <= 29.5 cm, height <= 29.5 cm, round (measure 2 diameters 90° apart; within 3 mm).
+6. Base: poster-board disc ~17 cm, mirror film on top. Funnel bottom edge sits on it, foil-taped.
+7. Sleeve: cut a soda can, wrap around a TEST cup over a 0.5 mm paper spacer, lower 4 cm only, tape seam, remove spacer, paint flat black (also a ~6 cm black disc where the cup sits). Hot-glue sleeve to the base, centred. Cup must lift straight out.
+8. Tape the top rim with foil tape (covers the cut board edge).
+9. Rules check: no polystyrene anywhere, nothing touches the water, cup inserts/removes freely, fits 30 cm cube with cup.
+
+## Home lamp setup
+- Clamp the lamp to a fixed shelf/table edge, bulb facing down. Set separation by stacking books/boxes under the device: **bulb bottom to the surface the device stands on** = 40/45/50/55 cm. Measure to the bulb glass, not the reflector.
+- Centre bulb over the funnel axis (plumb line or ruler).
+
+## Calibration runs
+- 100.0 g water (scale) at room temp, test cup into the sleeve, everything at room temp first.
+- **Probe runs (12):** DS18B20 tip in the water (not touching the cup), logger running (`probe_logger/`), lamp on, 15 min. Read the minute 10/11/12/13/14/15 temps -> 6 rows in the workbook's Runs tab. 3 runs at each of 40/45/50/55 cm.
+- **No-probe runs (2-3):** 10 and 15 min at 50 cm, lift cup out, stir, read within 1 min like the event. Difference vs probe runs = probe offset.
+- Cool down between runs: fresh water, device back to room temp (~10 min; check by hand/probe).
+- One 15-min run at 40 cm: check rim/film for scorching or warping.
+- Optional: repeat 2-3 cells with the 2nd bulb brand to see the bulb shift.
+
+## Event kit
+Device + spares (mirror film scrap, foil tape, spare sleeve), printed Table + Prediction worksheet, calculator (Class III), pencil. No phone. Device must be at room temp at impound.
