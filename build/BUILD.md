@@ -5,11 +5,11 @@ Prices: Walmart (ZIP 63026), rechecked 2026-12-10 via Walmart's catalog. Nothing
 | | Total |
 |---|---:|
 | Device | $45.86 |
-| Test rig | $59.15 |
-| **Required total** | **$105.01** (before tax) |
-| + optional 2nd bulb brand | $120.78 |
+| Test rig | $70.15 |
+| **Required total** | **$116.01** (before tax) |
+| + optional 2nd bulb brand | $131.78 |
 
-Tools assumed owned: craft knife, steel ruler, tape measure, printer (templates), calculator, ESP32 + 4.7k resistor + jumpers.
+Tools assumed owned: craft knife, steel ruler, tape measure, printer (templates), calculator.
 
 ## Build (~3-4 h + overnight paint)
 1. Print `cpc-v2.1-templates-letter.pdf` at **Actual size**. Measure the 10 cm bar. Tape pages together, cut out 5 paper patterns.
@@ -28,7 +28,7 @@ Tools assumed owned: craft knife, steel ruler, tape measure, printer (templates)
 
 ## Calibration runs
 - 100.0 g water (scale) at room temp, test cup into the sleeve, everything at room temp first.
-- **Probe runs (12):** DS18B20 tip in the water (not touching the cup), logger running (`probe_logger/`), lamp on, 15 min. Read the minute 10/11/12/13/14/15 temps -> 6 rows in the workbook's Runs tab. 3 runs at each of 40/45/50/55 cm.
+- **Probe runs (12):** ThermoPro TP-16 probe tip in the water (not touching the cup), display + cable outside the funnel, start its count-up timer with the lamp, 15 min. Write down the reading at minutes 10/11/12/13/14/15 (°F, convert later) -> 6 rows in the workbook's Runs tab. 3 runs at each of 40/45/50/55 cm.
 - **No-probe runs (2-3):** 10 and 15 min at 50 cm, lift cup out, stir, read within 1 min like the event. Difference vs probe runs = probe offset.
 - Cool down between runs: fresh water, device back to room temp (~10 min; check by hand/probe).
 - One 15-min run at 40 cm: check rim/film for scorching or warping.
