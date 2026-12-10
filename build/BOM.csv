@@ -1,0 +1,13 @@
+Part,Use,Qty,Unit price (USD),Total (USD),Store,Link,Notes
+Pen+Gear heavyweight white poster board 22x28 in 6-ct,Device: funnel bands + base,1,5.62,5.62,Walmart,https://www.walmart.com/ip/895808824,Need ~2 sheets; spares for a test build
+TSV self-adhesive PET flexible mirror sheet 19.7x39.4 in,Device: reflector lining,2,10.00,20.00,Walmart,https://www.walmart.com/ip/839386267,PET 0.004 in; 1 sheet is just enough by layout - 2nd is spare/redo. Reflectance unmeasured
+LuckArrives aluminium foil tape 2 in x 66 ft,Device: seams + rim,1,8.99,8.99,Walmart,https://www.walmart.com/ip/20437622877,
+Rust-Oleum 2X Ultra Cover flat black spray 12 oz,Device: sleeve + cup pad,1,6.98,6.98,Walmart,https://www.walmart.com/ip/17721959196,Flat (matte) finish; sleeve stays well under paint limits
+Aluminium from an empty soda can,Device: cup sleeve,1,0.00,0.00,Home,,Thin wall (~0.1 mm) - holds shape
+AdTech mini hot glue gun + sticks,Device: sleeve to base,1,4.27,4.27,Walmart,https://www.walmart.com/ip/1628655944,Skip if you own one
+Bayco SL-300 8.5 in clamp light (150 W R/BR max),Test rig: lamp,1,23.00,23.00,Walmart,https://www.walmart.com/ip/14003467,Metal reflector like the supervisor lamp
+Feit 125 W R40 clear heat lamp bulb,Test rig: bulb,1,12.95,12.95,Walmart,https://www.walmart.com/ip/23474219,Clear/untinted as rules require
+DS18B20 waterproof probe 1 m,Test rig: per-minute water temp,1,7.99,7.99,Walmart,https://www.walmart.com/ip/754901915,Runs on your ESP32 + 4.7k resistor; home testing only
+DAYBETTER 0.1 g kitchen scale,Test rig: weigh 100.0 g water,1,9.99,9.99,Walmart,https://www.walmart.com/ip/17585319053,Skip if you own a scale
+Great Value clear plastic cups 9 oz 100-ct,Test rig: test cups,1,5.18,5.18,Walmart,https://www.walmart.com/ip/13097864793,
+OPTIONAL Satco 125 W clear R40 heat bulb,Test rig: 2nd brand for bulb-shift check,1,15.99,15.99,Walmart,https://www.walmart.com/ip/50019107,Biggest prediction risk is a different bulb
