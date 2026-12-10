@@ -31,3 +31,11 @@ Big design decisions, newest at the bottom. Each entry: date, decision, why, alt
 ## 2026-12-09 — 3D comparison diagram added (no design change)
 - viz/design-comparison-3d.html (Three.js) + docs/design-comparison.png: v1 square, paraboloid, straight cone and the 3-band CPC side by side with real ray paths from the sims (bulb 50 cm, sim/record_paths.py).
 - Sampled entering rays reaching the cup: square 35%, paraboloid 42%, cone 43%, 3-band CPC 67%. The rest bounce back out the top. Confirms the v2 pick.
+
+## 2026-12-09 — Prediction method settled: calibration workbook (not a new design)
+- Prediction (20 pts) gets its own workbook, not just a table in CONCEPT.md: tabs Prediction / Runs / Table / Sim prior / How to use.
+- Method: 3 runs per bulb-height x heating-time cell (40/45/50/55 cm x 10-15 min = 72 runs; do the Regionals cells first: 40/45/50 cm, 10 min). Table takes the mean gain per cell; Prediction bilinearly interpolates between the nearest heights and times.
+- Each run logs bulb brand/model, height, time, start water temp, room temp, final temp; gain = final - start.
+- Until a cell has measured runs, Prediction falls back to the sim estimate (true-CPC thermal model, 100 W downward assumed, interpolated between 40/50/65 cm x 10/15 min) and says so in the Source row. Sim numbers must never be brought as the prediction.
+- Biggest prediction risk is a different bulb brand than the calibration bulb: test two brands at home if possible.
+- Workbook: prediction/Thermo-C-2027-Calibration-Prediction.xlsx. Rules allow notes on PAPER only (no phone), so the filled Table is printed and the lookup is done by calculator at the event. Announced bulb wattage (100–125 W allowed) scales the gain proportionally — approximate; calibrate a 100 W bulb too if possible. Nothing built or bought.
