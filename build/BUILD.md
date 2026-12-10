@@ -1,13 +1,13 @@
 # Build + test plan — v2.1 3-band faceted CPC
 
-Prices: Walmart (ZIP 63026), checked 2026-12-09 via Walmart's catalog. Nothing bought. See BOM.csv.
+Prices: Walmart (ZIP 63026), rechecked 2026-12-10 via Walmart's catalog. Nothing bought. See ../BOM.csv (root).
 
 | | Total |
 |---|---:|
 | Device | $45.86 |
-| Test rig | $59.11 |
-| **Required total** | **$104.97** (before tax) |
-| + optional 2nd bulb brand | $120.96 |
+| Test rig | $59.15 |
+| **Required total** | **$105.01** (before tax) |
+| + optional 2nd bulb brand | $120.78 |
 
 Tools assumed owned: craft knife, steel ruler, tape measure, printer (templates), calculator, ESP32 + 4.7k resistor + jumpers.
 
