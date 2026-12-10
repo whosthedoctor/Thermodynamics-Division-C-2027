@@ -47,3 +47,11 @@ Big design decisions, newest at the bottom. Each entry: date, decision, why, alt
 - Reflector: thick metallised PET or adhesive mirror film instead of emergency blanket (wrinkles).
 - Sleeve fixed to base, ~0.5 mm oversize.
 - Calibration: probe-in-water home runs logged every minute -> 12 runs instead of 72, plus a few no-probe runs for offset.
+
+## 2026-12-09 — Everything-needed plan (build/BUILD.md, proposals pending John)
+- Reflector: self-adhesive PET mirror sheet (TSV 19.7x39.4 in, Walmart $10) instead of mylar + spray glue — no glue step, flatter.
+- Sleeve: soda-can aluminium formed on a real test cup with a 0.5 mm spacer (cup sizes vary; no fixed template).
+- Home lamp height set by stacking the device on books, not a stand.
+- Calibration logging: DS18B20 probe on John's ESP32 (build/probe_logger/, compiles), home only.
+- BOM (Walmart, 2026-12-09): device $45.86 + rig $59.11 = $104.97 before tax; +$15.99 optional 2nd bulb. Not bought.
+- Templates: build/cpc-v2.1-templates-letter.pdf (17 Letter pages, 1:1).
