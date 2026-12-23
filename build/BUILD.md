@@ -5,9 +5,9 @@ Prices: Walmart (ZIP 63026), rechecked 2026-12-23 via Walmart's catalog. Nothing
 | | Total |
 |---|---:|
 | Device | $41.59 |
-| Test rig | $70.84 |
-| **Required total** | **$112.43** (before tax/shipping) |
-| + optional 2nd bulb brand | $128.20 |
+| Test rig | $61.85 |
+| **Required total** | **$103.44** (before tax/shipping; kitchen scale owned) |
+| + optional 2nd bulb brand | $119.21 |
 
 Tools assumed owned (unconfirmed): craft knife, steel ruler, tape measure, cutting mat, scissors, clear + painter's tape, printer (templates), plastic card, gloves, string + nut, books, calculator.
 
