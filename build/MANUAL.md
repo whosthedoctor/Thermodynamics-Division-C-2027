@@ -27,12 +27,12 @@ All prices Walmart, ZIP 63026, checked 2026-12-23. Links are in `BOM.csv`.
 | R1 | Bayco SL-300 8.5 in clamp light (150 W max) | 1 | $23.73 | In stock, ~Dec 30–Jan 4 |
 | R2 | Feit 125R40/1 125 W clear R40 heat bulb | 1 | $12.95 | In stock, ~Dec 30–Jan 5 |
 | R3 | ThermoPro TempPro TP16W probe thermometer (red) | 1 | $19.99 | In stock, ~Dec 26 |
-| R4 | DAYBETTER 0.1 g kitchen scale | 1 | $8.99 | In stock |
+| R4 | Kitchen scale (owned) | 1 | $0.00 | Owned |
 | R5 | Great Value clear 9 oz cups, 100-ct | 1 | $5.18 | In stock |
-| | **Test rig subtotal** | | **$70.84** | |
-| | **Required total (before tax/shipping)** | | **$112.43** | |
+| | **Test rig subtotal** | | **$61.85** | |
+| | **Required total (before tax/shipping)** | | **$103.44** | |
 | O1 | Optional: Satco 125 W clear R40 (2nd bulb brand) | 1 | $15.77 | In stock |
-| | **Total with optional bulb** | | **$128.20** | |
+| | **Total with optional bulb** | | **$119.21** | |
 
 Changes since the 2026-12-10 check: black TP-16 is out of stock, replaced by the red TP16W listing (same probe and timer); clamp light +$0.04; Feit bulb +$0.65; scale −$1.00; mini glue gun removed (see step 7).
 
