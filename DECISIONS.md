@@ -79,3 +79,6 @@ Big design decisions, newest at the bottom. Each entry: date, decision, why, alt
 - Base: two Ø19 cm poster-board discs (was ~17 cm) for a wider taping lip; mirror disc has a Ø6 cm hole where the black pad is painted (spray paint sticks poorly to PET film).
 - Added build/MANUAL.md + build/manual/ figures (rendered from the v2.1 numbers by figs.py) and build/Thermo_Build_Manual.pdf (10 pages).
 
+
+## 2026-12-23 — Kitchen scale owned
+John already has a kitchen scale, so R4 is $0. Required total $103.44 before tax/shipping ($119.21 with optional bulb).
