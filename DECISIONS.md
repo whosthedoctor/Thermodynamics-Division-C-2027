@@ -82,3 +82,6 @@ Big design decisions, newest at the bottom. Each entry: date, decision, why, alt
 
 ## 2026-12-23 — Kitchen scale owned
 John already has a kitchen scale, so R4 is $0. Required total $103.44 before tax/shipping ($119.21 with optional bulb).
+
+## 2026-12-23 — Cheaper flat black paint
+Swapped Rust-Oleum 2X Ultra Cover ($6.98) for Rust-Oleum Quick Color flat black ($2.94, oil-based, rated for metal). Only ~0.1 sq ft gets painted, so the cheaper can does the same job. Required total $99.40 before tax ($115.17 with optional bulb).
