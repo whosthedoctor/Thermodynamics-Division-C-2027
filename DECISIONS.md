@@ -85,3 +85,11 @@ John already has a kitchen scale, so R4 is $0. Required total $103.44 before tax
 
 ## 2026-12-23 — Cheaper flat black paint
 Swapped Rust-Oleum 2X Ultra Cover ($6.98) for Rust-Oleum Quick Color flat black ($2.94, oil-based, rated for metal). Only ~0.1 sq ft gets painted, so the cheaper can does the same job. Required total $99.40 before tax ($115.17 with optional bulb).
+
+## 2026-12-23 — Competitive review: snug sleeve + event-matched calibration
+Asked to make it a winnable design without spending money for no benefit. Full write-up: docs/COMPETITIVE-REVIEW.md. New model: sim/thermal_v3.py (sleeve node, evaporation, base conduction); light split: sim/hits_v21.py.
+- **Sleeve now snug** (no 0.5 mm paper spacer): formed on the cup with one tight paper turn, pre-curled tight, 2 cm overlap left free (3 tabs by it untaped), inside unpainted, 4.5 cm tall. Model: +2.6 °C at 50 cm/10 min (+3.2 at 40 cm; +3.2–3.9 at 15 min). $0.
+- **Calibration matches the supervisor** (national FAQ: top layer near centre, no stirring): probe ~1 cm deep at centre; no-probe runs unstirred, read at ~1 cm plus a ~2.5 cm "deep" reading in Notes. Protects the prediction score. $0.
+- **No lid confirmed** with evaporation modelled: −1.9 to +0.6 °C depending on fogging.
+- **Paint kept** (Quick Color, not high-heat): snug sleeve runs ~73 °C at 50 cm/10 min, ~94 °C worst case; added a paint check to the 40 cm/15 min run. Repaint with high-heat black only if it fails.
+- Proposals left for John: better film (unverified), lid A/B, mirror vs black pad. BOM unchanged: $99.40 required before tax/shipping.
