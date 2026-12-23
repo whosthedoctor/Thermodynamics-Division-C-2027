@@ -7,7 +7,7 @@ D5,Device,Aluminium from an empty soda can,Cup sleeve (lower 4 cm of cup),1,0.00
 R1,Test rig,"Bayco SL-300 8.5 in clamp light, 150 W max",Home lamp (metal reflector like supervisor's),1,23.73,23.73,Walmart,https://www.walmart.com/ip/14003467,"In stock (seller UZ Discounts); free shipping, est. Dec 30–Jan 4",Was $23.69 on 12-10
 R2,Test rig,Feit 125R40/1 125 W R40 clear heat lamp bulb,Home bulb,1,12.95,12.95,Walmart,https://www.walmart.com/ip/23474219,"In stock (seller EXWAY); free shipping, est. Dec 30–Jan 5",Was $12.30 on 12-10. Clear/untinted per rules
 R3,Test rig,"ThermoPro TempPro TP16W digital probe thermometer, 40 in cable (red)",Water temp during home runs (read every minute; built-in count-up timer),1,19.99,19.99,Walmart,https://www.walmart.com/ip/456438921,In stock (seller iTronics USA); est. arrival Sat Dec 26,"REPLACES black TP-16 (walmart.com/ip/606363294), OUT OF STOCK 12-23. Same TP16 probe/timer, listed as TP16W. Set to °F. Home only"
-R4,Test rig,DAYBETTER 0.1 g kitchen scale,Weigh 100.0 g water,1,8.99,8.99,Walmart,https://www.walmart.com/ip/17585319053,In stock,Was $9.99. Skip if a 0.1 g or 1 g kitchen scale is already at home
+R4,Test rig,DAYBETTER 0.1 g kitchen scale,Weigh 100.0 g water,1,8.99,0.00,Walmart,https://www.walmart.com/ip/17585319053,In stock,OWNED (John, 2026-12-23) - $0; link kept for reference
 R5,Test rig,"Great Value clear plastic cups 9 oz, 100-ct",Test cups (supervisor-style),1,5.18,5.18,Walmart,https://www.walmart.com/ip/13097864793,In stock; store delivery same day,Same price
 O1,Optional,Satco 125 W clear R40 heat bulb,2nd bulb brand for bulb-shift check,1,15.77,15.77,Walmart,https://www.walmart.com/ip/50019107,"In stock; free shipping, est. Dec 30–Jan 2",Same price. Biggest prediction risk is a different bulb
 T1,Tool (owned?),Craft knife + spare blades,Cutting board,1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
@@ -20,7 +20,7 @@ T7,Tool (owned?),"Old plastic card, soft cloth, work gloves",Squeegee film; hand
 T8,Tool (owned?),"String + nut, books/boxes, spoon, Class III calculator","Plumb line, lamp height, stirring, event math",1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
 
 ,,Device subtotal,,,,41.59,,,,
-,,Test rig subtotal,,,,70.84,,,,
-,,REQUIRED TOTAL (before tax/shipping),,,,112.43,,,,
-,,Total with optional bulb,,,,128.20,,,,
+,,Test rig subtotal,,,,61.85,,,,
+,,REQUIRED TOTAL (before tax/shipping),,,,103.44,,,,
+,,Total with optional bulb,,,,119.21,,,,
 ,,"Prices: Walmart catalog, ZIP 63026, checked 2026-12-23 ~4 PM CT. Nothing bought, no cart. Third-party seller items ship separately; Walmart showed free shipping on R1/R2/O1, fees on others not quoted. Removed vs 12-10: low-temp mini glue gun (sleeve now uses fold-out tabs + foil tape). TP-16 black out of stock -> TP16W red.",,,,,,,,
