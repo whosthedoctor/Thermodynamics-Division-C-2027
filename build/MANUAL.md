@@ -2,7 +2,9 @@
 
 Written 2026-12-23 for a first-time builder. Prices checked 2026-12-23 (Walmart, ZIP 63026). Nothing has been bought.
 
-**What you are building:** a mirror-lined funnel (a 3-band, faceted compound parabolic concentrator) that catches the heat lamp's light over a ~29 cm opening and funnels it onto a black sleeve around the bottom of the supervisor's cup. No lid, no insulation, no foam, no energy source.
+**What you are building:** a mirror-lined funnel (a 3-band, faceted compound parabolic concentrator) that catches the heat lamp's light over a ~29 cm opening and funnels it onto a snug black sleeve around the bottom of the supervisor's cup. No lid, no insulation, no foam, no energy source.
+
+**Updated 2026-12-23 (evening) to score more:** the sleeve now hugs the cup instead of leaving a 0.5 mm air gap (step 8; model: about +2.5 °C at 50 cm, 10 min, $0), and calibration now reads the water the way the supervisor will: top layer, centre, no stirring (step 13; protects the prediction score). Details: `docs/COMPETITIVE-REVIEW.md`.
 
 **Why v2.1, not v2:** v2 as drawn (top Ø ~29.6 cm, 30 cm tall) breaks the 30.0 cm cube rule once poster board, tape and base are added. v2.1 shrinks every radius ×0.98 and the height to 29.5 cm. The ray-trace sim gives it 41.4 / 35.3 / 20.5 % absorbed at bulb heights 40 / 50 / 65 cm, vs 42.2 / 36.7 / 21.5 % for v2: a small loss for a guaranteed fit.
 
@@ -36,7 +38,7 @@ All prices Walmart, ZIP 63026, checked 2026-12-23. Links are in `BOM.csv`.
 
 Changes since the 2026-12-10 check: black TP-16 is out of stock, replaced by the red TP16W listing (same probe and timer); clamp light +$0.04; Feit bulb +$0.65; scale −$1.00; mini glue gun removed (see step 7).
 
-**Tools (assumed at home, $0, not confirmed):** craft knife with fresh blades, steel ruler (30 cm or longer), tape measure, cutting mat or scrap cardboard, scissors, clear tape, painter's tape, pencil and marker, printer with ~25 sheets of Letter paper, an old plastic card (squeegee), soft cloth, work gloves, string and a nut (plumb line), books or boxes, a spoon, a Class III calculator.
+**Tools (assumed at home, $0, not confirmed):** craft knife with fresh blades, steel ruler (30 cm or longer), tape measure, cutting mat or scrap cardboard, scissors, clear tape, painter's tape, pencil and marker, printer with ~25 sheets of Letter paper, an old plastic card (squeegee), soft cloth, work gloves, string and a nut (plumb line), books or boxes, a Class III calculator.
 
 ## 2. Print the templates
 
@@ -111,20 +113,27 @@ How to cut poster board cleanly: lay the steel ruler on the line and hold it dow
 
 **Black pad.** Mask all the mirror around the Ø6 cm hole with painter's tape and paper. Spray 2–3 light coats of flat black onto the exposed board circle, 20 cm away, a few minutes apart.
 
-**Sleeve (formed on a real cup).**
+**Sleeve (formed on a real cup, snug fit).** The sleeve catches about 60 % of the absorbed light, and that heat has to cross into the water. Every 0.1 mm of air between sleeve and cup holds the sleeve hotter, so it loses more heat to the air from its black outside. The model: a 0.5 mm gap costs about 2.5 °C at 50 cm, 10 min (about 3–4 °C at 40 cm or 15 min) compared with a snug sleeve. So the sleeve is formed **with no spacer**, and its overlap is left **free** so it springs closed around the cup.
 
-1. Take one of your 9 oz test cups. Make a mark 4 cm up from the bottom. (100 mL of water stands about 3.7 cm deep.)
-2. Wrap **5 turns of printer paper** around the bottom of the cup and tape it. This ~0.5 mm spacer is the gap between cup and sleeve, so the supervisor's cup slides in even if it's a little bigger than yours.
-3. Wrap a strip of paper over the spacer and trace the lower 4 cm onto it. Unroll it: that's your sleeve pattern, a gentle arc ~21 cm long (cup sizes vary, so don't use a fixed template). Add 1 cm of overlap at one end and a row of 1 cm deep tabs along the **bottom** edge.
-4. Cut the top and bottom off a soda can with scissors (gloves on, the edges are sharp) and flatten the wall. Trace the pattern and cut it out. Snip between the tabs.
-5. Wrap the aluminium around the spacer-covered cup, overlap 1 cm and foil-tape the seam on the outside. Score each tab's fold line lightly with the back of the knife, then fold the tabs **outward** 90° so they lie flat.
-6. Slide it off, remove the paper spacer, and check that a fresh cup drops in and lifts out freely.
-7. Spray the sleeve flat black, inside and outside, 2–3 **light** coats (thick paint eats the 0.5 mm gap). Make a spare sleeve the same way.
-8. Let paint dry overnight (Quick Color: dry to touch in ~20 min, full cure ~24 h).
+1. Take one of your 9 oz test cups. Make a mark **4.5 cm** up from the bottom. (100 mL of water stands about 3.7 cm deep. The extra 0.8 cm still covers the water if a bigger cup sits a few mm higher.)
+2. Wrap **one** turn of printer paper tightly around the bottom of the cup (no spacer) and trace the lower 4.5 cm onto it. Unroll it: that's your sleeve pattern, a gentle arc ~20 cm long (cup sizes vary, so don't use a fixed template). Add **2 cm** at one end for the overlap. Draw 1 cm deep tabs along the **bottom** edge, but **not** along the last 2 cm (the overlap flap has no tabs).
+3. Cut the top and bottom off a soda can with scissors (gloves on, the edges are sharp) and flatten the wall. Trace the pattern and cut it out. Snip between the tabs.
+4. **Pre-curl it tighter than the cup:** roll the strip around something about 4–5 cm across (a pill bottle or a broom handle), then let it spring open. It should want to close smaller than the cup.
+5. Wrap it around a test cup: the plain end inside, the 2 cm flap outside. **Do not tape the overlap.** Score each tab's fold line lightly with the back of the knife, then fold the tabs **outward** 90° so they lie flat.
+6. **Paint the outside only:** leave the sleeve on a spare cup (the cup masks the inside) and spray the outside flat black, 2–3 light coats, 20 cm away. A bare inside fits closer to the cup; paint there would only add thickness. Make a spare sleeve the same way.
+7. Let paint dry overnight (Quick Color: dry to touch in ~20 min, full cure ~24 h).
 
 **Why no glue gun:** the cup area is the most irradiated spot and the water can approach 60 °C. Low-temperature hot glue can soften there. Fold-out tabs under foil tape can't melt and come apart easily if a judge asks you to disassemble.
 
-**Mount.** Centre the sleeve over the black pad. Foil-tape each tab to the base. Check again: a fresh cup drops in, sits on the black pad, and lifts straight out.
+**Why no lid:** rechecked 2026-12-23 with evaporation added to the model. A clear disc resting on the cup cuts evaporation but also blocks some of the light entering the cup mouth (about 40 % of what the water absorbs comes in that way). Net: between −1.9 and +0.6 °C depending on how clear the disc stays when it fogs. Not worth a part. (It would be legal: the national FAQ lets you place something on or around the cup, but no tape or clips on it.)
+
+**Mount.** Centre the sleeve over the black pad. Foil-tape the tabs to the base **except the 3 tabs next to the overlap**: leave those free so the overlap can slide open for a bigger cup.
+
+**Fit check (do it with 3 different fresh cups):**
+
+- Press a fresh cup gently straight down. It should go down to the pad, or stop no more than ~5 mm above it on the taper. Both are fine.
+- The sleeve should touch the cup all the way round. Slide a strip of printer paper between them at a few spots: it should be pinched, not loose.
+- The cup lifts out with one hand and the sleeve stays put. The cup must not dent or change shape (the rules don't allow altering the cup). If it dents, the curl is too tight: open it slightly by hand.
 
 ## 9. Attach the funnel to the base
 
@@ -132,6 +141,8 @@ How to cut poster board cleanly: lay the steel ruler on the line and hold it dow
 2. Set the funnel (small end down) on the Ø15.7 cm circle on the base, centred on the sleeve.
 3. Cut 8 pieces of foil tape ~5 cm long. Stick each one half on the funnel and half on the base, spaced around the outside.
 4. Reach in through the top and test: insert and remove a cup of water 5 times without spilling or catching. The finger gap at the cup rim is about 8 cm.
+
+<!-- pagebreak -->
 
 ## 10. Cube-fit check (every dimension under 30.0 cm)
 
@@ -156,7 +167,10 @@ If anything measures 30.0 or more, trim it now. A construction violation multipl
 - [ ] The supervisor's 9 oz cup inserts and removes freely, and nothing touches the water. Nothing is added to the water.
 - [ ] Device + cup fit a 30.0 cm cube as set up.
 - [ ] Device and spares are at room temperature at impound and at the start.
-- [ ] You can explain the design (why a CPC, why black sleeve, why no lid) and how you built it.
+- [ ] You can explain the design (why a CPC, why a snug black sleeve, why no lid) and how you built it.
+- [ ] National FAQ (soinc.org, Thermodynamics C, read 2026-12-23): you may place something on or around the cup, but **no tape, glue, rubber bands or clips on the cup**, the cup can't be altered (no painting it), and **nothing wet** (no water in the device). The snug sleeve is part of the device, not attached to the cup, and it doesn't dent the cup.
+- [ ] The supervisor reads the **top layer of water near the centre** of the cup, probe only as deep as needed, **no stirring or swirling** (national FAQ). Your calibration is done the same way (step 13).
+- [ ] Polystyrene: the national FAQ allowed it again on 11/23/26, but Missouri's page (read 2026-12-23) still bans it. The build has none, so either way it's fine.
 - [ ] Be able to take it apart if the supervisor asks (it's tape, so it comes apart).
 - [ ] Bring to the event: device + spares (mirror scrap, foil tape, spare sleeve), printed Table and worksheet, pencil, up to 2 Class III calculators. Notes on paper only: **no phone or laptop.**
 - [ ] During the 10–15 min of heating: **don't touch the device or the lamp** (TS and PS = 0).
@@ -178,7 +192,7 @@ If anything measures 30.0 or more, trim it now. A construction violation multipl
 1. Start everything at room temperature (device, cup, water). Wait ~10 min between runs and use fresh water each time.
 2. Put a dry test cup on the scale, tare, and pour exactly **100.0 g** of room-temperature water.
 3. Put the cup in the sleeve. Note the start temperature (TP16W, **°F**) and room temperature.
-4. **Probe runs:** hang the TP16W probe tip in the middle of the water, not touching the cup; run the cable out over the rim. Start the TP16W **count-up timer** when you switch on the lamp. Don't touch anything.
+4. **Probe runs:** hang the TP16W probe tip at the **centre of the cup, about 1 cm below the water surface** (where the supervisor will measure), not touching the cup; run the cable out over the rim. Tape the cable to the lamp stand or a book outside the funnel so the depth doesn't change. Start the TP16W **count-up timer** when you switch on the lamp. Don't touch anything.
 5. Write down the reading at minutes **10, 11, 12, 13, 14 and 15**, then switch off the lamp.
 
 **Run plan:**
@@ -190,8 +204,8 @@ If anything measures 30.0 or more, trim it now. A construction violation multipl
 | 50 cm | 3 | 3 (two at 10 min, one at 15 min) |
 | 55 cm | 3 | — |
 
-- **No-probe runs:** no probe in the water during heating, like the event. At 10 (or 15) min switch off, lift the cup out, set it beside the device, stir once with the spoon and read within 1 minute. These measure how much the probe itself changes the result.
-- One of the 40 cm runs: look for scorched board, lifting film or soft tape after 15 min.
+- **No-probe runs:** no probe in the water during heating, like the event. At 10 (or 15) min switch off, lift the cup out and set it beside the device. **Don't stir or swirl** (the supervisor won't). Put the probe tip at the centre, ~1 cm deep, and read when it settles, within 1 minute. Write that in the minute column. Then push the tip to ~2.5 cm deep and write that reading in **Notes** as "deep". These measure how much the probe changes the result, and how much warmer the top is than the middle.
+- One of the 40 cm runs: look for scorched board, lifting film or soft tape after 15 min. Also check the **sleeve paint**: no smell, blistering, stickiness or shiny spots. (Quick Color isn't a high-heat paint; the model puts the snug sleeve at ~85–95 °C in that worst case.) If it fails, repaint the sleeve with a high-heat flat black.
 - Optional: repeat 2–3 cells with the Satco bulb to see how much a different bulb shifts the gain.
 
 ## 14. Use the prediction workbook
@@ -200,7 +214,7 @@ File: `prediction/Thermo-C-2027-Calibration-Prediction.xlsx`.
 
 1. **Runs tab:** one row per run. Fill date, bulb, height, method (Probe / No-probe), start temp (°F), room temp (°F), minutes 10–15 (°F). The sheet converts to °C gains.
 2. **Table tab:** fills itself with the average probe-run gain (°C) for each height × minute. A blank cell means no run covers it yet.
-3. **Column N (Runs tab)** shows the probe offset for each no-probe run. If it's more than about 1 °C, add that offset to your predictions.
+3. **Column N (Runs tab)** shows the probe offset for each no-probe run. If it's more than about 1 °C, add that offset to your predictions. Also compare the "deep" readings in Notes: that's how much a supervisor who pushes the probe deeper would read lower. If it's more than ~1 °C and the supervisor's thermometer clearly needs deep immersion (e.g. a long glass thermometer), take part of it off.
 4. **Prediction tab:** enter the announced start temp (°C), bulb height, heating time, room temp and wattage. The answer is in **B11**. The Source row says Measured, Mixed or SIM ESTIMATE; until it says Measured, don't trust it.
 
 **At the event (no phone):** print the Table tab and a blank worksheet before the tournament.
