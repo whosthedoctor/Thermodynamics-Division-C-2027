@@ -2,7 +2,7 @@ Ref,Group,Part,Use,Qty,Unit price (USD),Total (USD),Store,Link,"Stock (checked 2
 D1,Device,"Pen+Gear heavyweight white poster board 22x28 in, 6-ct","Funnel bands, base, joint hoops",1,5.62,5.62,Walmart,https://www.walmart.com/ip/895808824,In stock; store delivery same day,2 sheets used; rest are spares for a practice build. Same price as 12-10
 D2,Device,TSV self-adhesive PET flexible mirror sheet 19.7x39.4 in,Reflector lining (inside of funnel + base),2,10.00,20.00,Walmart,https://www.walmart.com/ip/839386267,In stock (seller WOWParts); est. arrival Mon Dec 28,Sheet 1 = 5 funnel pieces; sheet 2 = base disc + redo spares. Reflectance unmeasured. Same price
 D3,Device,LuckArrives aluminium foil tape 2 in x 66 ft,"Seams, band joints, base edge, sleeve tabs, top rim",1,8.99,8.99,Walmart,https://www.walmart.com/ip/20437622877,In stock; est. arrival Mon Dec 28,Same price
-D4,Device,Rust-Oleum 2X Ultra Cover flat black spray 12 oz,Cup sleeve + black pad under cup,1,6.98,6.98,Walmart,https://www.walmart.com/ip/17721959196,In stock,Flat/matte. Same price
+D4,Device,Rust-Oleum Quick Color flat black spray 10 oz,Cup sleeve + black pad under cup,1,2.94,2.94,Walmart,https://www.walmart.com/ip/417649875,In stock (Walmart; delivery from store),"Flat, oil-based, rated for metal; covers ~8 sq ft (need <0.1). Swapped 12-23 from 2X Ultra Cover $6.98 (ip/17721959196) to save $4.04, same job"
 D5,Device,Aluminium from an empty soda can,Cup sleeve (lower 4 cm of cup),1,0.00,0.00,Home,,—,From home; take 2 cans (one spare sleeve)
 R1,Test rig,"Bayco SL-300 8.5 in clamp light, 150 W max",Home lamp (metal reflector like supervisor's),1,23.73,23.73,Walmart,https://www.walmart.com/ip/14003467,"In stock (seller UZ Discounts); free shipping, est. Dec 30–Jan 4",Was $23.69 on 12-10
 R2,Test rig,Feit 125R40/1 125 W R40 clear heat lamp bulb,Home bulb,1,12.95,12.95,Walmart,https://www.walmart.com/ip/23474219,"In stock (seller EXWAY); free shipping, est. Dec 30–Jan 5",Was $12.30 on 12-10. Clear/untinted per rules
@@ -19,8 +19,8 @@ T6,Tool (owned?),"Printer + Letter paper (~25 sheets), pencil, marker","Template
 T7,Tool (owned?),"Old plastic card, soft cloth, work gloves",Squeegee film; handle can edges,1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
 T8,Tool (owned?),"String + nut, books/boxes, spoon, Class III calculator","Plumb line, lamp height, stirring, event math",1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
 
-,,Device subtotal,,,,41.59,,,,
+,,Device subtotal,,,,37.55,,,,
 ,,Test rig subtotal,,,,61.85,,,,
-,,REQUIRED TOTAL (before tax/shipping),,,,103.44,,,,
-,,Total with optional bulb,,,,119.21,,,,
+,,REQUIRED TOTAL (before tax/shipping),,,,99.40,,,,
+,,Total with optional bulb,,,,115.17,,,,
 ,,"Prices: Walmart catalog, ZIP 63026, checked 2026-12-23 ~4 PM CT. Nothing bought, no cart. Third-party seller items ship separately; Walmart showed free shipping on R1/R2/O1, fees on others not quoted. Removed vs 12-10: low-temp mini glue gun (sleeve now uses fold-out tabs + foil tape). TP-16 black out of stock -> TP16W red.",,,,,,,,
