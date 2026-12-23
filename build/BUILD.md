@@ -1,24 +1,24 @@
 # Build + test plan — v2.1 3-band faceted CPC
 
-Prices: Walmart (ZIP 63026), rechecked 2026-12-10 via Walmart's catalog. Nothing bought. See ../BOM.csv (root).
+Prices: Walmart (ZIP 63026), rechecked 2026-12-23 via Walmart's catalog. Nothing bought. See ../BOM.csv (root). Full step-by-step manual with figures: [MANUAL.md](MANUAL.md) / [Thermo_Build_Manual.pdf](Thermo_Build_Manual.pdf).
 
 | | Total |
 |---|---:|
-| Device | $45.86 |
-| Test rig | $70.15 |
-| **Required total** | **$116.01** (before tax) |
-| + optional 2nd bulb brand | $131.78 |
+| Device | $41.59 |
+| Test rig | $70.84 |
+| **Required total** | **$112.43** (before tax/shipping) |
+| + optional 2nd bulb brand | $128.20 |
 
-Tools assumed owned: craft knife, steel ruler, tape measure, printer (templates), calculator.
+Tools assumed owned (unconfirmed): craft knife, steel ruler, tape measure, cutting mat, scissors, clear + painter's tape, printer (templates), plastic card, gloves, string + nut, books, calculator.
 
-## Build (~3-4 h + overnight paint)
+## Build (~5-6 h hands-on + overnight paint, estimate; detail in MANUAL.md)
 1. Print `cpc-v2.1-templates-letter.pdf` at **Actual size**. Measure the 10 cm bar. Tape pages together, cut out 5 paper patterns.
 2. Stick mirror film onto poster board FLAT first (peel backing gradually, squeegee from the centre with a card). Then trace patterns on the board side and cut. Mirror = concave/inside face.
 3. Roll each band, overlap the tab, foil-tape the seam on the OUTSIDE. Bands 2 and 3: tape the two halves together first.
 4. Stack bands: bottom edge of each band butts the top edge of the one below; foil tape around the outside joint. Add an extra poster-board hoop over each joint for stiffness.
 5. Check: top OD <= 29.5 cm, height <= 29.5 cm, round (measure 2 diameters 90° apart; within 3 mm).
-6. Base: poster-board disc ~17 cm, mirror film on top. Funnel bottom edge sits on it, foil-taped.
-7. Sleeve: cut a soda can, wrap around a TEST cup over a 0.5 mm paper spacer, lower 4 cm only, tape seam, remove spacer, paint flat black (also a ~6 cm black disc where the cup sits). Hot-glue sleeve to the base, centred. Cup must lift straight out.
+6. Base: two Ø19 cm poster-board discs, mirror film on top with a Ø6 cm hole for the black pad. Funnel bottom edge sits on it, foil-taped.
+7. Sleeve: cut a soda can, wrap around a TEST cup over a 0.5 mm paper spacer, lower 4 cm only, tape seam, remove spacer, paint flat black (also a ~6 cm black disc where the cup sits). Sleeve has ~1 cm fold-out tabs at its bottom, foil-taped to the base, centred (no hot glue: the cup area runs hot). Cup must lift straight out.
 8. Tape the top rim with foil tape (covers the cut board edge).
 9. Rules check: no polystyrene anywhere, nothing touches the water, cup inserts/removes freely, fits 30 cm cube with cup.
 

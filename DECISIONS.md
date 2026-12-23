@@ -69,3 +69,13 @@ Big design decisions, newest at the bottom. Each entry: date, decision, why, alt
 - Runs col N shows the probe offset for no-probe runs vs the probe Table mean.
 - Prediction tab: each bracketing corner now uses the measured value if present, else the sim prior for that corner (was all-or-nothing fallback to sim). Source row now reads Measured / Mixed / SIM ESTIMATE. Verified in LibreOffice with synthetic 50 cm data: Table 44.44/47.22/50.00/52.22/54.44/56.67 °C, 52 cm interpolates to 42.71 °C.
 - How to use rewritten for the TP-16 procedure.
+
+## 2026-12-23 — Building v2.1 + build manual
+- Building **v2.1** (radii x0.98, 29.5 cm tall: 7.84/11.74/13.71/14.52 cm at 0/10/20/29.5) because v2 as drawn breaks the 30 cm cube once board, tape and base are added.
+- BOM rechecked (Walmart, ZIP 63026, 2026-12-23): device $41.59 + rig $70.84 = **$112.43 required** before tax/shipping; **$128.20** with optional Satco bulb. Not bought.
+  - ThermoPro TP-16 black (606363294) OUT OF STOCK -> TempPro TP16W red (456438921, $19.99, in stock).
+  - Clamp light $23.69->$23.73, Feit bulb $12.30->$12.95, scale $9.99->$8.99; rest unchanged.
+- Dropped the low-temp mini glue gun ($4.27): the cup area is the most irradiated spot and water can approach ~60 °C, so low-temp glue may soften. Sleeve now has ~1 cm fold-out tabs at its bottom, foil-taped to the base (also easy to disassemble for a materials check).
+- Base: two Ø19 cm poster-board discs (was ~17 cm) for a wider taping lip; mirror disc has a Ø6 cm hole where the black pad is painted (spray paint sticks poorly to PET film).
+- Added build/MANUAL.md + build/manual/ figures (rendered from the v2.1 numbers by figs.py) and build/Thermo_Build_Manual.pdf (10 pages).
+

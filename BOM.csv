@@ -1,19 +1,26 @@
-Ref,Group,Part,Use,Qty,Unit price (USD),Total (USD),Store,Link,Notes
-D1,Device,"Pen+Gear heavyweight white poster board 22x28 in, 6-ct",Funnel bands + base,1,5.62,5.62,Walmart,https://www.walmart.com/ip/895808824,~2 sheets used; rest are spares for a test build
-D2,Device,TSV self-adhesive PET flexible mirror sheet 19.7x39.4 in,Reflector lining (inside of funnel + base),2,10.00,20.00,Walmart,https://www.walmart.com/ip/839386267,1 sheet just fits the 5 pieces; 2nd is a spare/redo. Reflectance unmeasured
-D3,Device,LuckArrives aluminium foil tape 2 in x 66 ft,"Seams, band joints, top rim",1,8.99,8.99,Walmart,https://www.walmart.com/ip/20437622877,
-D4,Device,Rust-Oleum 2X Ultra Cover flat black spray 12 oz,Cup sleeve + black pad under cup,1,6.98,6.98,Walmart,https://www.walmart.com/ip/17721959196,Flat/matte
-D5,Device,Aluminium from an empty soda can,Cup sleeve (lower 4 cm),1,0.00,0.00,Home,,From home
-D6,Device,AdTech mini hot glue gun + sticks,Sleeve to base,1,4.27,4.27,Walmart,https://www.walmart.com/ip/1628655944,Skip if owned
-R1,Test rig,"Bayco SL-300 8.5 in clamp light, 150 W R/BR max",Home lamp (metal reflector like supervisor's),1,23.69,23.69,Walmart,https://www.walmart.com/ip/14003467,
-R2,Test rig,Feit 125R40/1 125 W R40 clear heat lamp bulb,Home bulb,1,12.30,12.30,Walmart,https://www.walmart.com/ip/23474219,Clear/untinted per rules
-R3,Test rig,"ThermoPro TP-16 digital probe thermometer, 40 in cable",Water temp during home runs (read every minute; built-in count-up timer),1,18.99,18.99,Walmart,https://www.walmart.com/ip/606363294,Home only. Set to °F for finer 1° steps (0.56 °C). ±1 °C spec; no-probe runs measure offset. Replaces DS18B20 + ESP32
-R4,Test rig,DAYBETTER 0.1 g kitchen scale,Weigh 100.0 g water,1,9.99,9.99,Walmart,https://www.walmart.com/ip/17585319053,Skip if owned
-R5,Test rig,"Great Value clear plastic cups 9 oz, 100-ct",Test cups,1,5.18,5.18,Walmart,https://www.walmart.com/ip/13097864793,
-O1,Optional,Satco 125 W clear R40 heat bulb,2nd bulb brand for bulb-shift check,1,15.77,15.77,Walmart,https://www.walmart.com/ip/50019107,Biggest prediction risk is a different bulb
+Ref,Group,Part,Use,Qty,Unit price (USD),Total (USD),Store,Link,"Stock (checked 2026-12-23, ZIP 63026)",Notes
+D1,Device,"Pen+Gear heavyweight white poster board 22x28 in, 6-ct","Funnel bands, base, joint hoops",1,5.62,5.62,Walmart,https://www.walmart.com/ip/895808824,In stock; store delivery same day,2 sheets used; rest are spares for a practice build. Same price as 12-10
+D2,Device,TSV self-adhesive PET flexible mirror sheet 19.7x39.4 in,Reflector lining (inside of funnel + base),2,10.00,20.00,Walmart,https://www.walmart.com/ip/839386267,In stock (seller WOWParts); est. arrival Mon Dec 28,Sheet 1 = 5 funnel pieces; sheet 2 = base disc + redo spares. Reflectance unmeasured. Same price
+D3,Device,LuckArrives aluminium foil tape 2 in x 66 ft,"Seams, band joints, base edge, sleeve tabs, top rim",1,8.99,8.99,Walmart,https://www.walmart.com/ip/20437622877,In stock; est. arrival Mon Dec 28,Same price
+D4,Device,Rust-Oleum 2X Ultra Cover flat black spray 12 oz,Cup sleeve + black pad under cup,1,6.98,6.98,Walmart,https://www.walmart.com/ip/17721959196,In stock,Flat/matte. Same price
+D5,Device,Aluminium from an empty soda can,Cup sleeve (lower 4 cm of cup),1,0.00,0.00,Home,,—,From home; take 2 cans (one spare sleeve)
+R1,Test rig,"Bayco SL-300 8.5 in clamp light, 150 W max",Home lamp (metal reflector like supervisor's),1,23.73,23.73,Walmart,https://www.walmart.com/ip/14003467,"In stock (seller UZ Discounts); free shipping, est. Dec 30–Jan 4",Was $23.69 on 12-10
+R2,Test rig,Feit 125R40/1 125 W R40 clear heat lamp bulb,Home bulb,1,12.95,12.95,Walmart,https://www.walmart.com/ip/23474219,"In stock (seller EXWAY); free shipping, est. Dec 30–Jan 5",Was $12.30 on 12-10. Clear/untinted per rules
+R3,Test rig,"ThermoPro TempPro TP16W digital probe thermometer, 40 in cable (red)",Water temp during home runs (read every minute; built-in count-up timer),1,19.99,19.99,Walmart,https://www.walmart.com/ip/456438921,In stock (seller iTronics USA); est. arrival Sat Dec 26,"REPLACES black TP-16 (walmart.com/ip/606363294), OUT OF STOCK 12-23. Same TP16 probe/timer, listed as TP16W. Set to °F. Home only"
+R4,Test rig,DAYBETTER 0.1 g kitchen scale,Weigh 100.0 g water,1,8.99,8.99,Walmart,https://www.walmart.com/ip/17585319053,In stock,Was $9.99. Skip if a 0.1 g or 1 g kitchen scale is already at home
+R5,Test rig,"Great Value clear plastic cups 9 oz, 100-ct",Test cups (supervisor-style),1,5.18,5.18,Walmart,https://www.walmart.com/ip/13097864793,In stock; store delivery same day,Same price
+O1,Optional,Satco 125 W clear R40 heat bulb,2nd bulb brand for bulb-shift check,1,15.77,15.77,Walmart,https://www.walmart.com/ip/50019107,"In stock; free shipping, est. Dec 30–Jan 2",Same price. Biggest prediction risk is a different bulb
+T1,Tool (owned?),Craft knife + spare blades,Cutting board,1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
+T2,Tool (owned?),Steel ruler (30 cm+) and tape measure,"Measuring, scoring",1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
+T3,Tool (owned?),Cutting mat or scrap cardboard,Protect the table,1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
+T4,Tool (owned?),Scissors,"Can aluminium, mirror film",1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
+T5,Tool (owned?),Clear tape + painter's/masking tape,"Joining templates, temporary holds, masking",1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
+T6,Tool (owned?),"Printer + Letter paper (~25 sheets), pencil, marker","Templates, spacer, notes",1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
+T7,Tool (owned?),"Old plastic card, soft cloth, work gloves",Squeegee film; handle can edges,1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
+T8,Tool (owned?),"String + nut, books/boxes, spoon, Class III calculator","Plumb line, lamp height, stirring, event math",1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
 
-,,Device subtotal,,,,45.86,,,
-,,Test rig subtotal,,,,70.15,,,
-,,REQUIRED TOTAL (before tax),,,,116.01,,,
-,,Total with optional bulb,,,,131.78,,,
-,,"Prices: Walmart catalog ZIP 63026 checked 2026-12-10; all in stock; nothing bought. Tools assumed owned: craft knife, steel ruler, tape measure, printer, calculator. No ESP32 needed. TP-16 price checked 2026-12-10.",,,,,,,
+,,Device subtotal,,,,41.59,,,,
+,,Test rig subtotal,,,,70.84,,,,
+,,REQUIRED TOTAL (before tax/shipping),,,,112.43,,,,
+,,Total with optional bulb,,,,128.20,,,,
+,,"Prices: Walmart catalog, ZIP 63026, checked 2026-12-23 ~4 PM CT. Nothing bought, no cart. Third-party seller items ship separately; Walmart showed free shipping on R1/R2/O1, fees on others not quoted. Removed vs 12-10: low-temp mini glue gun (sleeve now uses fold-out tabs + foil tape). TP-16 black out of stock -> TP16W red.",,,,,,,,
