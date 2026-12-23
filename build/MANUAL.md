@@ -21,18 +21,18 @@ All prices Walmart, ZIP 63026, checked 2026-12-23. Links are in `BOM.csv`.
 | D1 | Pen+Gear heavyweight poster board 22×28 in, 6-ct | 1 | $5.62 | In stock |
 | D2 | TSV self-adhesive PET mirror sheet 19.7×39.4 in | 2 | $20.00 | In stock, ~Dec 28 |
 | D3 | LuckArrives aluminium foil tape 2 in × 66 ft | 1 | $8.99 | In stock, ~Dec 28 |
-| D4 | Rust-Oleum 2X Ultra Cover flat black spray | 1 | $6.98 | In stock |
+| D4 | Rust-Oleum Quick Color flat black spray 10 oz | 1 | $2.94 | In stock |
 | D5 | Empty soda cans (aluminium) | 2 | $0 | From home |
-| | **Device subtotal** | | **$41.59** | |
+| | **Device subtotal** | | **$37.55** | |
 | R1 | Bayco SL-300 8.5 in clamp light (150 W max) | 1 | $23.73 | In stock, ~Dec 30–Jan 4 |
 | R2 | Feit 125R40/1 125 W clear R40 heat bulb | 1 | $12.95 | In stock, ~Dec 30–Jan 5 |
 | R3 | ThermoPro TempPro TP16W probe thermometer (red) | 1 | $19.99 | In stock, ~Dec 26 |
 | R4 | Kitchen scale (owned) | 1 | $0.00 | Owned |
 | R5 | Great Value clear 9 oz cups, 100-ct | 1 | $5.18 | In stock |
 | | **Test rig subtotal** | | **$61.85** | |
-| | **Required total (before tax/shipping)** | | **$103.44** | |
+| | **Required total (before tax/shipping)** | | **$99.40** | |
 | O1 | Optional: Satco 125 W clear R40 (2nd bulb brand) | 1 | $15.77 | In stock |
-| | **Total with optional bulb** | | **$119.21** | |
+| | **Total with optional bulb** | | **$115.17** | |
 
 Changes since the 2026-12-10 check: black TP-16 is out of stock, replaced by the red TP16W listing (same probe and timer); clamp light +$0.04; Feit bulb +$0.65; scale −$1.00; mini glue gun removed (see step 7).
 
@@ -120,7 +120,7 @@ How to cut poster board cleanly: lay the steel ruler on the line and hold it dow
 5. Wrap the aluminium around the spacer-covered cup, overlap 1 cm and foil-tape the seam on the outside. Score each tab's fold line lightly with the back of the knife, then fold the tabs **outward** 90° so they lie flat.
 6. Slide it off, remove the paper spacer, and check that a fresh cup drops in and lifts out freely.
 7. Spray the sleeve flat black, inside and outside, 2–3 **light** coats (thick paint eats the 0.5 mm gap). Make a spare sleeve the same way.
-8. Let paint dry overnight (Rust-Oleum: dry to touch quickly, full cure ~24 h).
+8. Let paint dry overnight (Quick Color: dry to touch in ~20 min, full cure ~24 h).
 
 **Why no glue gun:** the cup area is the most irradiated spot and the water can approach 60 °C. Low-temperature hot glue can soften there. Fold-out tabs under foil tape can't melt and come apart easily if a judge asks you to disassemble.
 
