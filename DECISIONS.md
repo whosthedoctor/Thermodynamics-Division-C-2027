@@ -100,3 +100,10 @@ Asked to make it a winnable design without spending money for no benefit. Full w
 - CONCEPT / FEASIBILITY / SIM-V1: current-state banners added; v2 geometry, 0.5 mm oversize sleeve, glue/mylar, old BOM and old gain numbers marked superseded (history kept). RULES: national polystyrene change + FAQ clarifications (top-layer unstirred reading, nothing taped/clipped to the cup).
 - Workbook "Sim prior" refreshed to thermal_v3, snug sleeve (e.g. 41.6 / 38.6 / 35.9 / 30.9 °C at 40 / 45 / 50 / 55 cm, 10 min; was 53.0 / 49.7 / 46.4 / 40.1 from the old true-CPC model). Lamp output still unmeasured; measured runs replace it. Formulas rechecked in LibreOffice. How-to tab now names the TP16W.
 - BOM tool rows: dropped "spacer" and "spoon/stirring" (no longer used). Manual changelog line fixed (scale owned, paint swap, step ref). How-it-works viz text: sleeve 4.5 cm, snug. Lid test / better film / pad A/B remain proposals, not adopted.
+
+
+## 2026-12-23 evening — Home Depot swaps + high-heat paint (John's choice)
+- R1 clamp light: Bayco SL-300 $23.73 (Walmart) -> HDX 8.5 in 150 W HDX85W150 $15.98 (Home Depot), same spec.
+- R2 bulb: same Feit 125R40/1 clear 120 V, $12.95 Walmart -> $9.98 Home Depot.
+- D4 paint: Quick Color $2.94 -> Rust-Oleum Specialty High Heat flat Bar-B-Que Black $6.98 (Home Depot), removes the paint-failure risk at ~94 °C worst case.
+- Totals: device $41.59, rig $51.13, required **$92.72**, with optional bulb $108.49. Amazon not checked (blocks AI agents). Home Depot has no PET mirror sheet or 22x28 poster board; those stay Walmart.
