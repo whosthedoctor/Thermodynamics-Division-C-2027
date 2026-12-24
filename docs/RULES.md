@@ -5,7 +5,7 @@ Source: 2027 Division C rules manual pages C57–C59 (copy hosted at gvsu.edu: h
 ## Device (Section 3)
 - Collects heat from the supervisor's lamp to warm room-temperature water.
 - Banned: asbestos, mineral wool, fiberglass (= written test only); thermometers, probes, commercial thermoses/coolers/vacuum-sealed devices.
-- **Missouri + national clarification: no polystyrene** — no Styrofoam, no plastic marked "6"/"PS". (Foam board has a polystyrene core → banned too.)
+- **Missouri: no polystyrene** — no Styrofoam, no plastic marked "6"/"PS". (Foam board has a polystyrene core → banned too.) The national FAQ allowed polystyrene again on 11/23/26, but Missouri's clarifications page (read 2026-12-23) still bans it. The build uses none.
 - Must be able to insert and remove the supervisor's 9 oz plastic party cup with water.
 - Device + cup must fit a **30.0 × 30.0 × 30.0 cm cube** when set up.
 - Parts may be inside the cup but nothing may touch the water; nothing added to the water.
@@ -26,6 +26,12 @@ Source: 2027 Division C rules manual pages C57–C59 (copy hosted at gvsu.edu: h
 - No touching the device or lamp during heating (TS and PS = 0).
 - Prediction must be in before heating ends.
 - At end: cup removed fully from device, temperature measured (~1 min).
+
+## Official FAQ clarifications (soinc.org Thermodynamics C FAQ, read 2026-12-23)
+- Supervisor measures the **top layer of water near the centre**, probe only as deep as needed; **no stirring, swirling or shaking** before the reading. (Calibration copies this.)
+- Teams may place something on or around the cup at insertion, but **no tape, glue, rubber bands or clips on the cup**, no altering its shape, no painting it, no water as thermal paste. (The sleeve is part of the device, sits on the base, and doesn't deform the cup.)
+- A lid over the cup may be lifted to insert the cup.
+- Missing impound = one extra construction violation.
 
 ## Scoring (Section 6)
 - FS = ES (50, test) + TS (30, temperature gain vs best team) + PS (20, prediction accuracy vs best team).
