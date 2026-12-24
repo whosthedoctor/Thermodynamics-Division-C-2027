@@ -1,6 +1,8 @@
 # Build feasibility review — Concept v2 (2026-12-09)
 
-Status: review + proposed changes. Nothing built or bought. Proposals pending John.
+Status (2026-12-09): review + proposed changes. Nothing built or bought.
+
+> **Outcome (updated 2026-12-23):** adopted — v2.1 geometry (§1), 5-piece split + printed templates (§2), self-adhesive PET mirror sheet (§3), poster-board hoops at the joints (§4 option A), sleeve fixed to the base (§5), probe-in-water calibration, 12 + 3 runs (§7). **Superseded:** the ~0.5 mm oversize sleeve in §5 — the sleeve is now snug with an untaped spring overlap (a 0.5 mm gap costs ~2.6 °C at 50 cm in `sim/thermal_v3.py`; see COMPETITIVE-REVIEW.md). Calibration now reads ~1 cm deep at centre, unstirred, like the supervisor.
 
 ## 1. 30 cm cube margin — TOO TIGHT as drawn
 v2 top diameter 29.72 cm is the *reflector* surface. Board (~0.5 mm) + seam tape on the outside push the OD to ~29.9–30.0 cm, and any base/floor sheet under the funnel adds height over 30.0 cm. One bad measurement at impound = construction violation (TS/PS x0.7).
@@ -33,7 +35,7 @@ Poster-board frusta joined only by tape can oval and sag. Options:
 - Full printed shell: ~2,320 cm² lateral area, ~350 g at 1.2 mm wall, but ~10 segments (bed limit 256 mm) and many hours. Not recommended.
 
 ## 5. Cup handling
-At the cup rim height (z=10) the funnel radius is 11.7 cm vs cup rim radius 3.75 cm -> ~8 cm finger gap. Cup can be lowered/lifted by its rim in the 1-min windows. Sleeve should be FIXED to the base (cup lifts out clean; a slip-on sleeve would have to be pulled off the cup before measurement). Cup size varies (2.9–3.0 in mouth), so make sleeve ~0.5 mm oversize. Contact loss vs a tight fit is unmeasured — test once.
+At the cup rim height (z=10) the funnel radius is 11.7 cm vs cup rim radius 3.75 cm -> ~8 cm finger gap. Cup can be lowered/lifted by its rim in the 1-min windows. Sleeve should be FIXED to the base (cup lifts out clean; a slip-on sleeve would have to be pulled off the cup before measurement). Cup size varies (2.9–3.0 in mouth), so make sleeve ~0.5 mm oversize. Contact loss vs a tight fit is unmeasured — test once. *(Superseded 2026-12-23: snug spring-fit sleeve, untaped overlap absorbs cup variation; 3-cup fit check in the manual.)*
 
 ## 6. Heat / scorch — low risk
 Rim at bulb 40 cm is ~10.5 cm below and ~14.5 cm off-axis (~54° off the beam axis); modeled irradiance there is small (order 0.02–0.1 W/cm²). Still do one 15-min run at 40 cm and check the rim.
