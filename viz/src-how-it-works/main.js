@@ -200,7 +200,7 @@ const MATS = [
   { n: 3, t: 'Aluminium foil tape', d: 'Joins the seams and band joints on the outside and wraps the top rim so no cut board edge faces the lamp.' },
   { n: 4, t: 'Paper stiffening hoops', d: 'A poster-board ring over each joint keeps the funnel round, so every test run is the same shape. Same shape = predictable result.' },
   { n: 5, t: 'Base disc', d: 'Poster board with mirror film on top. The funnel and the sleeve are fixed to it, so the cup always lands in the same spot.' },
-  { n: 6, t: 'Black sleeve', d: 'Thin soda-can aluminium painted flat black, around the bottom 4 cm of the cup only. It soaks up light and passes the heat through the cup wall. It touches the cup, never the water.' },
+  { n: 6, t: 'Black sleeve', d: 'Thin soda-can aluminium painted flat black, snug around the bottom 4.5 cm of the cup only (overlap untaped, so it springs onto the cup). It soaks up light and passes the heat through the cup wall. It touches the cup, never the water.' },
   { n: 7, t: 'Black pad', d: 'Flat-black spot under the cup so light hitting the floor there turns into heat at the cup bottom.' },
   { n: 8, t: 'Cup + 100 mL water', d: 'Clear 9 oz party cup and water, both handed out by the event supervisor. We put the cup in and lift it straight out.' },
   { n: 9, t: 'Heat lamp (supplied)', d: 'Clamp lamp with a metal reflector and a clear 100–125 W heat bulb, pointing down, 40–55 cm above the table. The supervisor sets the height and time.' },
