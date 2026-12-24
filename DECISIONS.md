@@ -93,3 +93,10 @@ Asked to make it a winnable design without spending money for no benefit. Full w
 - **No lid confirmed** with evaporation modelled: −1.9 to +0.6 °C depending on fogging.
 - **Paint kept** (Quick Color, not high-heat): snug sleeve runs ~73 °C at 50 cm/10 min, ~94 °C worst case; added a paint check to the 40 cm/15 min run. Repaint with high-heat black only if it fails.
 - Proposals left for John: better film (unverified), lid A/B, mirror vs black pad. BOM unchanged: $99.40 required before tax/shipping.
+
+## 2026-12-23 — Repo brought up to date + new device diagram (no design change)
+- New overall diagram `Images/device-diagram.png` (script `build/manual/device_diagram.py`): v2.1 funnel to scale, snug sleeve, Ø19 base with Ø6 pad, cup, lamp with the 40–65 cm height range, 30 cm cube; sample rays are real 2D traces off the drawn walls. Embedded at the top of README.
+- README rewritten around the current design, status, totals ($99.40 / $115.17) and file links.
+- CONCEPT / FEASIBILITY / SIM-V1: current-state banners added; v2 geometry, 0.5 mm oversize sleeve, glue/mylar, old BOM and old gain numbers marked superseded (history kept). RULES: national polystyrene change + FAQ clarifications (top-layer unstirred reading, nothing taped/clipped to the cup).
+- Workbook "Sim prior" refreshed to thermal_v3, snug sleeve (e.g. 41.6 / 38.6 / 35.9 / 30.9 °C at 40 / 45 / 50 / 55 cm, 10 min; was 53.0 / 49.7 / 46.4 / 40.1 from the old true-CPC model). Lamp output still unmeasured; measured runs replace it. Formulas rechecked in LibreOffice. How-to tab now names the TP16W.
+- BOM tool rows: dropped "spacer" and "spoon/stirring" (no longer used). Manual changelog line fixed (scale owned, paint swap, step ref). How-it-works viz text: sleeve 4.5 cm, snug. Lid test / better film / pad A/B remain proposals, not adopted.
