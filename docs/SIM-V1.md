@@ -1,5 +1,7 @@
 # Simulation v1 — curved concentrators, thermal model, real BOM
 
+> **Historical (2026-12-09).** Shape conclusions still hold and led to the 3-band CPC. Superseded since: geometry is now v2.1 (`sim/feasibility_trim.py`); the thermal model is now `sim/thermal_v3.py` (sleeve node, evaporation, base conduction: ~42 / 36 / 31 °C at 40 / 50 / 55 cm, 10 min, snug sleeve); the BOM below is replaced by `BOM.csv` ($99.40 required, 2026-12-23) — the hot glue gun, mylar + spray glue and 0.5 mm aluminium sheet are no longer used; the lid result was rechecked with evaporation (−1.9 to +0.6 °C, still no lid).
+
 Date: 2026-12-09. Code: `sim/parabolic.py` (new), `sim/thermal.py` (new).
 `sim/raytrace.py` untouched. Nothing built, bought, or pushed.
 
