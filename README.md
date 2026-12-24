@@ -14,6 +14,24 @@ Device for the build portion of Science Olympiad **Thermodynamics C (2027)**: a 
 - **Model (not measured, 100 W lamp output assumed):** absorbs ~41 / 35 / 30 % of the lamp's downward light and gains ~42 / 36 / 31 °C in 10 min at bulb 40 / 50 / 55 cm (`sim/thermal_v3.py`).
 - **Prediction:** home calibration with a probe thermometer read the way the supervisor reads (top layer, centre, no stirring), 12 probe + 3 no-probe runs, lookup table in the workbook, printed for the event.
 
+## What changed on 2026-12-23 ("make it winnable" pass)
+- **Snug sleeve:** formed directly on a cup with no spacer, 4.5 cm tall, painted outside only, overlap left untaped so it springs onto the supervisor's cup. The old 0.5 mm gap let the sleeve run hot and lose heat to air. Model: **+2.6 °C** at 50 cm / 10 min (~+2 gain points).
+- **Calibration matches the supervisor:** probe tip at the centre ~1 cm deep, no stirring (FAQ: top layer, unstirred). The old stir-and-read method would have predicted ~1–4 °C low.
+- **Cheaper paint:** Rust-Oleum Quick Color flat black $2.94 (was 2X Ultra Cover $6.98). Not rated for high heat: the sleeve can reach ~94 °C worst case, so the 40 cm / 15 min test run includes a paint check; repaint with high-heat black only if it blisters or smells.
+- Earlier the same day: red TP16W thermometer (black TP-16 out of stock), taped sleeve tabs instead of a glue gun, kitchen scale owned.
+
+## What I already have vs. need to buy (2026-12-23)
+| Item | Status | Cost |
+|---|---|---|
+| Empty soda cans (2) | **Have** | $0 |
+| Kitchen scale | **Have** | $0 |
+| Poster board, mirror sheets ×2, foil tape, flat black paint | Buy | $37.55 |
+| Clamp lamp, 125 W clear heat bulb, TP16W thermometer, 9 oz cups | Buy | $61.85 |
+| **Total to buy** | | **$99.40** before tax/shipping |
+| Optional 2nd bulb brand (Satco) | Optional | +$15.77 |
+
+Hand tools (craft knife, ruler, tape, printer, etc.) are assumed at home; see the manual's tool list.
+
 ## Files
 - Build manual (step by step, figures): [build/Thermo_Build_Manual.pdf](build/Thermo_Build_Manual.pdf) · source [build/MANUAL.md](build/MANUAL.md)
 - Build + test plan summary: [build/BUILD.md](build/BUILD.md)
