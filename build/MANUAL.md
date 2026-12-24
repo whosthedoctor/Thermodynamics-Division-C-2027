@@ -4,7 +4,7 @@ Written 2026-12-23 for a first-time builder. Prices checked 2026-12-23 (Walmart,
 
 **What you are building:** a mirror-lined funnel (a 3-band, faceted compound parabolic concentrator) that catches the heat lamp's light over a ~29 cm opening and funnels it onto a snug black sleeve around the bottom of the supervisor's cup. No lid, no insulation, no foam, no energy source.
 
-**Updated 2026-12-23 (evening) to score more:** the sleeve now hugs the cup instead of leaving a 0.5 mm air gap (step 8; model: about +2.5 °C at 50 cm, 10 min, $0), and calibration now reads the water the way the supervisor will: top layer, centre, no stirring (step 13; protects the prediction score). Details: `docs/COMPETITIVE-REVIEW.md`.
+**Updated 2026-12-23 (evening) to score more:** the sleeve now hugs the cup instead of leaving a 0.5 mm air gap (step 8; model: about +2.6 °C at 50 cm, 10 min, $0), and calibration now reads the water the way the supervisor will: top layer, centre, no stirring (step 13; protects the prediction score). Details: `docs/COMPETITIVE-REVIEW.md`.
 
 **Why v2.1, not v2:** v2 as drawn (top Ø ~29.6 cm, 30 cm tall) breaks the 30.0 cm cube rule once poster board, tape and base are added. v2.1 shrinks every radius ×0.98 and the height to 29.5 cm. The ray-trace sim gives it 41.4 / 35.3 / 20.5 % absorbed at bulb heights 40 / 50 / 65 cm, vs 42.2 / 36.7 / 21.5 % for v2: a small loss for a guaranteed fit.
 
@@ -36,7 +36,7 @@ All prices Walmart, ZIP 63026, checked 2026-12-23. Links are in `BOM.csv`.
 | O1 | Optional: Satco 125 W clear R40 (2nd bulb brand) | 1 | $15.77 | In stock |
 | | **Total with optional bulb** | | **$115.17** | |
 
-Changes since the 2026-12-10 check: black TP-16 is out of stock, replaced by the red TP16W listing (same probe and timer); clamp light +$0.04; Feit bulb +$0.65; scale −$1.00; mini glue gun removed (see step 7).
+Changes since the 2026-12-10 check: black TP-16 is out of stock, replaced by the red TP16W listing (same probe and timer); clamp light +$0.04; Feit bulb +$0.65; kitchen scale now owned ($0); mini glue gun removed (see step 8); flat black paint switched to Quick Color (−$4.04).
 
 **Tools (assumed at home, $0, not confirmed):** craft knife with fresh blades, steel ruler (30 cm or longer), tape measure, cutting mat or scrap cardboard, scissors, clear tape, painter's tape, pencil and marker, printer with ~25 sheets of Letter paper, an old plastic card (squeegee), soft cloth, work gloves, string and a nut (plumb line), books or boxes, a Class III calculator.
 
@@ -113,7 +113,7 @@ How to cut poster board cleanly: lay the steel ruler on the line and hold it dow
 
 **Black pad.** Mask all the mirror around the Ø6 cm hole with painter's tape and paper. Spray 2–3 light coats of flat black onto the exposed board circle, 20 cm away, a few minutes apart.
 
-**Sleeve (formed on a real cup, snug fit).** The sleeve catches about 60 % of the absorbed light, and that heat has to cross into the water. Every 0.1 mm of air between sleeve and cup holds the sleeve hotter, so it loses more heat to the air from its black outside. The model: a 0.5 mm gap costs about 2.5 °C at 50 cm, 10 min (about 3–4 °C at 40 cm or 15 min) compared with a snug sleeve. So the sleeve is formed **with no spacer**, and its overlap is left **free** so it springs closed around the cup.
+**Sleeve (formed on a real cup, snug fit).** The sleeve catches about 60 % of the absorbed light, and that heat has to cross into the water. Every 0.1 mm of air between sleeve and cup holds the sleeve hotter, so it loses more heat to the air from its black outside. The model: a 0.5 mm gap costs about 2.6 °C at 50 cm, 10 min (about 3–4 °C at 40 cm or 15 min) compared with a snug sleeve. So the sleeve is formed **with no spacer**, and its overlap is left **free** so it springs closed around the cup.
 
 1. Take one of your 9 oz test cups. Make a mark **4.5 cm** up from the bottom. (100 mL of water stands about 3.7 cm deep. The extra 0.8 cm still covers the water if a bigger cup sits a few mm higher.)
 2. Wrap **one** turn of printer paper tightly around the bottom of the cup (no spacer) and trace the lower 4.5 cm onto it. Unroll it: that's your sleeve pattern, a gentle arc ~20 cm long (cup sizes vary, so don't use a fixed template). Add **2 cm** at one end for the overlap. Draw 1 cm deep tabs along the **bottom** edge, but **not** along the last 2 cm (the overlap flap has no tabs).
