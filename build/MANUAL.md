@@ -16,27 +16,27 @@ Written 2026-12-23 for a first-time builder. Prices checked 2026-12-23 (Walmart,
 
 ## 1. Parts and tools
 
-All prices Walmart, ZIP 63026, checked 2026-12-23. Links are in `BOM.csv`.
+Prices from Walmart and Home Depot (D4, R1, R2), ZIP 63026, checked 2026-12-23. Links are in `BOM.csv`.
 
 | Ref | Part | Qty | Price | Stock 12-23 |
 |---|---|---|---|---|
 | D1 | Pen+Gear heavyweight poster board 22×28 in, 6-ct | 1 | $5.62 | In stock |
 | D2 | TSV self-adhesive PET mirror sheet 19.7×39.4 in | 2 | $20.00 | In stock, ~Dec 28 |
 | D3 | LuckArrives aluminium foil tape 2 in × 66 ft | 1 | $8.99 | In stock, ~Dec 28 |
-| D4 | Rust-Oleum Quick Color flat black spray 10 oz | 1 | $2.94 | In stock |
+| D4 | Rust-Oleum High Heat flat black spray 12 oz (Home Depot) | 1 | $6.98 | In stock |
 | D5 | Empty soda cans (aluminium) | 2 | $0 | From home |
-| | **Device subtotal** | | **$37.55** | |
-| R1 | Bayco SL-300 8.5 in clamp light (150 W max) | 1 | $23.73 | In stock, ~Dec 30–Jan 4 |
-| R2 | Feit 125R40/1 125 W clear R40 heat bulb | 1 | $12.95 | In stock, ~Dec 30–Jan 5 |
+| | **Device subtotal** | | **$41.59** | |
+| R1 | HDX 8.5 in clamp light, 150 W max (Home Depot) | 1 | $15.98 | In stock, pickup |
+| R2 | Feit 125R40/1 125 W clear R40 heat bulb (Home Depot) | 1 | $9.98 | In stock, pickup |
 | R3 | ThermoPro TempPro TP16W probe thermometer (red) | 1 | $19.99 | In stock, ~Dec 26 |
 | R4 | Kitchen scale (owned) | 1 | $0.00 | Owned |
 | R5 | Great Value clear 9 oz cups, 100-ct | 1 | $5.18 | In stock |
-| | **Test rig subtotal** | | **$61.85** | |
-| | **Required total (before tax/shipping)** | | **$99.40** | |
+| | **Test rig subtotal** | | **$51.13** | |
+| | **Required total (before tax/shipping)** | | **$92.72** | |
 | O1 | Optional: Satco 125 W clear R40 (2nd bulb brand) | 1 | $15.77 | In stock |
-| | **Total with optional bulb** | | **$115.17** | |
+| | **Total with optional bulb** | | **$108.49** | |
 
-Changes since the 2026-12-10 check: black TP-16 is out of stock, replaced by the red TP16W listing (same probe and timer); clamp light +$0.04; Feit bulb +$0.65; kitchen scale now owned ($0); mini glue gun removed (see step 8); flat black paint switched to Quick Color (−$4.04).
+Changes since the 2026-12-10 check: black TP-16 is out of stock, replaced by the red TP16W listing (same probe and timer); clamp light +$0.04; Feit bulb +$0.65; kitchen scale now owned ($0); mini glue gun removed (see step 8); clamp light and bulb moved to Home Depot (−$10.72); paint is Rust-Oleum High Heat flat black from Home Depot.
 
 **Tools (assumed at home, $0, not confirmed):** craft knife with fresh blades, steel ruler (30 cm or longer), tape measure, cutting mat or scrap cardboard, scissors, clear tape, painter's tape, pencil and marker, printer with ~25 sheets of Letter paper, an old plastic card (squeegee), soft cloth, work gloves, string and a nut (plumb line), books or boxes, a Class III calculator.
 
@@ -121,7 +121,7 @@ How to cut poster board cleanly: lay the steel ruler on the line and hold it dow
 4. **Pre-curl it tighter than the cup:** roll the strip around something about 4–5 cm across (a pill bottle or a broom handle), then let it spring open. It should want to close smaller than the cup.
 5. Wrap it around a test cup: the plain end inside, the 2 cm flap outside. **Do not tape the overlap.** Score each tab's fold line lightly with the back of the knife, then fold the tabs **outward** 90° so they lie flat.
 6. **Paint the outside only:** leave the sleeve on a spare cup (the cup masks the inside) and spray the outside flat black, 2–3 light coats, 20 cm away. A bare inside fits closer to the cup; paint there would only add thickness. Make a spare sleeve the same way.
-7. Let paint dry overnight (Quick Color: dry to touch in ~20 min, full cure ~24 h).
+7. Let paint dry overnight (follow the can's recoat/cure times; high-heat paint fully cures with heat, the first hot test run does that).
 
 **Why no glue gun:** the cup area is the most irradiated spot and the water can approach 60 °C. Low-temperature hot glue can soften there. Fold-out tabs under foil tape can't melt and come apart easily if a judge asks you to disassemble.
 
@@ -205,7 +205,7 @@ If anything measures 30.0 or more, trim it now. A construction violation multipl
 | 55 cm | 3 | — |
 
 - **No-probe runs:** no probe in the water during heating, like the event. At 10 (or 15) min switch off, lift the cup out and set it beside the device. **Don't stir or swirl** (the supervisor won't). Put the probe tip at the centre, ~1 cm deep, and read when it settles, within 1 minute. Write that in the minute column. Then push the tip to ~2.5 cm deep and write that reading in **Notes** as "deep". These measure how much the probe changes the result, and how much warmer the top is than the middle.
-- One of the 40 cm runs: look for scorched board, lifting film or soft tape after 15 min. Also check the **sleeve paint**: no smell, blistering, stickiness or shiny spots. (Quick Color isn't a high-heat paint; the model puts the snug sleeve at ~85–95 °C in that worst case.) If it fails, repaint the sleeve with a high-heat flat black.
+- One of the 40 cm runs: look for scorched board, lifting film or soft tape after 15 min. Also check the **sleeve paint**: no smell, blistering, stickiness or shiny spots. (The model puts the snug sleeve at ~85–95 °C in that worst case; the high-heat paint is rated for it. A little smell on the first hot run is the paint curing.)
 - Optional: repeat 2–3 cells with the Satco bulb to see how much a different bulb shifts the gain.
 
 ## 14. Use the prediction workbook
