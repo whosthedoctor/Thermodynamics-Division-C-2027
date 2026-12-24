@@ -15,9 +15,9 @@ T2,Tool (owned?),Steel ruler (30 cm+) and tape measure,"Measuring, scoring",1,0.
 T3,Tool (owned?),Cutting mat or scrap cardboard,Protect the table,1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
 T4,Tool (owned?),Scissors,"Can aluminium, mirror film",1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
 T5,Tool (owned?),Clear tape + painter's/masking tape,"Joining templates, temporary holds, masking",1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
-T6,Tool (owned?),"Printer + Letter paper (~25 sheets), pencil, marker","Templates, spacer, notes",1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
+T6,Tool (owned?),"Printer + Letter paper (~25 sheets), pencil, marker","Templates, sleeve pattern, notes",1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
 T7,Tool (owned?),"Old plastic card, soft cloth, work gloves",Squeegee film; handle can edges,1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
-T8,Tool (owned?),"String + nut, books/boxes, spoon, Class III calculator","Plumb line, lamp height, stirring, event math",1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
+T8,Tool (owned?),"String + nut, books/boxes, Class III calculator","Plumb line, lamp height, event math",1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
 
 ,,Device subtotal,,,,37.55,,,,
 ,,Test rig subtotal,,,,61.85,,,,
