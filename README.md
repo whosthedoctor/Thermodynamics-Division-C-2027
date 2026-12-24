@@ -21,14 +21,20 @@ Device for the build portion of Science Olympiad **Thermodynamics C (2027)**: a 
 - Earlier the same day: red TP16W thermometer (black TP-16 out of stock), taped sleeve tabs instead of a glue gun, kitchen scale owned.
 
 ## What I already have vs. need to buy (2026-12-23)
-| Item | Status | Cost |
-|---|---|---|
-| Empty soda cans (2) | **Have** | $0 |
-| Kitchen scale | **Have** | $0 |
-| Poster board, mirror sheets ×2, foil tape, flat black paint | Buy | $37.55 |
-| Clamp lamp, 125 W clear heat bulb, TP16W thermometer, 9 oz cups | Buy | $61.85 |
-| **Total to buy** | | **$99.40** before tax/shipping |
-| Optional 2nd bulb brand (Satco) | Optional | +$15.77 |
+| Item | Status | Cost | Link |
+|---|---|---|---|
+| Empty soda cans (2) | **Have** | $0 | — |
+| Kitchen scale | **Have** | $0 | [Walmart](https://www.walmart.com/ip/17585319053) |
+| Pen+Gear heavyweight poster board, 6-pack | Buy | $5.62 | [Walmart](https://www.walmart.com/ip/895808824) |
+| TSV PET mirror sheet ×2 | Buy | $20.00 | [Walmart](https://www.walmart.com/ip/839386267) |
+| LuckArrives aluminium foil tape 2 in | Buy | $8.99 | [Walmart](https://www.walmart.com/ip/20437622877) |
+| Rust-Oleum Quick Color flat black | Buy | $2.94 | [Walmart](https://www.walmart.com/ip/417649875) |
+| Bayco SL-300 8.5 in clamp light | Buy | $23.73 | [Walmart](https://www.walmart.com/ip/14003467) |
+| Feit 125R40/1 125 W clear heat bulb | Buy | $12.95 | [Walmart](https://www.walmart.com/ip/23474219) |
+| TempPro TP16W probe thermometer | Buy | $19.99 | [Walmart](https://www.walmart.com/ip/456438921) |
+| Great Value 9 oz clear cups, 100 ct | Buy | $5.18 | [Walmart](https://www.walmart.com/ip/13097864793) |
+| **Total to buy** | | **$99.40** before tax/shipping | |
+| Optional: Satco 125 W R40 (2nd bulb brand) | Optional | +$15.77 | [Walmart](https://www.walmart.com/ip/50019107) |
 
 Hand tools (craft knife, ruler, tape, printer, etc.) are assumed at home; see the manual's tool list.
 
