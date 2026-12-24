@@ -17,7 +17,8 @@ Device for the build portion of Science Olympiad **Thermodynamics C (2027)**: a 
 ## What changed on 2026-12-23 ("make it winnable" pass)
 - **Snug sleeve:** formed directly on a cup with no spacer, 4.5 cm tall, painted outside only, overlap left untaped so it springs onto the supervisor's cup. The old 0.5 mm gap let the sleeve run hot and lose heat to air. Model: **+2.6 °C** at 50 cm / 10 min (~+2 gain points).
 - **Calibration matches the supervisor:** probe tip at the centre ~1 cm deep, no stirring (FAQ: top layer, unstirred). The old stir-and-read method would have predicted ~1–4 °C low.
-- **Cheaper paint:** Rust-Oleum Quick Color flat black $2.94 (was 2X Ultra Cover $6.98). Not rated for high heat: the sleeve can reach ~94 °C worst case, so the 40 cm / 15 min test run includes a paint check; repaint with high-heat black only if it blisters or smells.
+- **Paint:** Rust-Oleum High Heat flat black (Home Depot $6.98) so the sleeve paint is safe at the ~94 °C worst case.
+- **Home Depot swaps (evening 12-23):** HDX 8.5 in 150 W clamp light $15.98 (was Bayco $23.73) and the same Feit 125R40 bulb $9.98 (was $12.95). Total now **$92.72**.
 - Earlier the same day: red TP16W thermometer (black TP-16 out of stock), taped sleeve tabs instead of a glue gun, kitchen scale owned.
 
 ## What I already have vs. need to buy (2026-12-23)
@@ -28,12 +29,12 @@ Device for the build portion of Science Olympiad **Thermodynamics C (2027)**: a 
 | Pen+Gear heavyweight poster board, 6-pack | Buy | $5.62 | [Walmart](https://www.walmart.com/ip/895808824) |
 | TSV PET mirror sheet ×2 | Buy | $20.00 | [Walmart](https://www.walmart.com/ip/839386267) |
 | LuckArrives aluminium foil tape 2 in | Buy | $8.99 | [Walmart](https://www.walmart.com/ip/20437622877) |
-| Rust-Oleum Quick Color flat black | Buy | $2.94 | [Walmart](https://www.walmart.com/ip/417649875) |
-| Bayco SL-300 8.5 in clamp light | Buy | $23.73 | [Walmart](https://www.walmart.com/ip/14003467) |
-| Feit 125R40/1 125 W clear heat bulb | Buy | $12.95 | [Walmart](https://www.walmart.com/ip/23474219) |
+| Rust-Oleum High Heat flat black 12 oz | Buy | $6.98 | [Home Depot](https://www.homedepot.com/p/Rust-Oleum-Specialty-12-Ounce-High-Heat-Flat-Bar-B-Que-Black-Interior-Exterior-Spray-Paint-7778830/202315061) |
+| HDX 8.5 in 150 W clamp light | Buy | $15.98 | [Home Depot](https://www.homedepot.com/p/HDX-8-1-2-in-150-Watt-Incandescent-Clamp-Light-HDX85W150/333983931) |
+| Feit 125R40/1 125 W clear heat bulb | Buy | $9.98 | [Home Depot](https://www.homedepot.com/p/Feit-Electric-125-Watt-BR40-Clear-Reflector-E26-Heat-Lamp-Dimmable-120-Volt-Infrared-Incandescent-Light-Bulb-1-Pack-125R40-1-HDRP/312502108) |
 | TempPro TP16W probe thermometer | Buy | $19.99 | [Walmart](https://www.walmart.com/ip/456438921) |
 | Great Value 9 oz clear cups, 100 ct | Buy | $5.18 | [Walmart](https://www.walmart.com/ip/13097864793) |
-| **Total to buy** | | **$99.40** before tax/shipping | |
+| **Total to buy** | | **$92.72** before tax/shipping | |
 | Optional: Satco 125 W R40 (2nd bulb brand) | Optional | +$15.77 | [Walmart](https://www.walmart.com/ip/50019107) |
 
 Hand tools (craft knife, ruler, tape, printer, etc.) are assumed at home; see the manual's tool list.
@@ -42,7 +43,7 @@ Hand tools (craft knife, ruler, tape, printer, etc.) are assumed at home; see th
 - Build manual (step by step, figures): [build/Thermo_Build_Manual.pdf](build/Thermo_Build_Manual.pdf) · source [build/MANUAL.md](build/MANUAL.md)
 - Build + test plan summary: [build/BUILD.md](build/BUILD.md)
 - Templates (print at Actual size): [build/cpc-v2.1-templates-letter.pdf](build/cpc-v2.1-templates-letter.pdf)
-- Bill of materials: [BOM.csv](BOM.csv) — **$99.40 required** before tax/shipping ($115.17 with optional 2nd bulb). Walmart, ZIP 63026, checked 2026-12-23; kitchen scale owned.
+- Bill of materials: [BOM.csv](BOM.csv) — **$92.72 required** before tax/shipping ($108.49 with optional 2nd bulb). Walmart + Home Depot (lamp, bulb, paint), ZIP 63026, checked 2026-12-23; kitchen scale owned.
 - Calibration + prediction workbook: [prediction/Thermo-C-2027-Calibration-Prediction.xlsx](prediction/Thermo-C-2027-Calibration-Prediction.xlsx)
 - Competitive review (what was changed to score more): [docs/COMPETITIVE-REVIEW.md](docs/COMPETITIVE-REVIEW.md)
 - Concept + design comparison: [docs/CONCEPT.md](docs/CONCEPT.md) · feasibility review: [docs/FEASIBILITY.md](docs/FEASIBILITY.md) · sim write-up: [docs/SIM-V1.md](docs/SIM-V1.md)
