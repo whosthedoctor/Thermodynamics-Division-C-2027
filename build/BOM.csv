@@ -1,26 +1,27 @@
-Ref,Group,Part,Use,Qty,Unit price (USD),Total (USD),Store,Link,"Stock (checked 2026-12-23, ZIP 63026)",Notes
-D1,Device,"Pen+Gear heavyweight white poster board 22x28 in, 6-ct","Funnel bands, base, joint hoops",1,5.62,5.62,Walmart,https://www.walmart.com/ip/895808824,In stock; store delivery same day,2 sheets used; rest are spares for a practice build. Same price as 12-10
-D2,Device,TSV self-adhesive PET flexible mirror sheet 19.7x39.4 in,Reflector lining (inside of funnel + base),2,10.00,20.00,Walmart,https://www.walmart.com/ip/839386267,In stock (seller WOWParts); est. arrival Mon Dec 28,Sheet 1 = 5 funnel pieces; sheet 2 = base disc + redo spares. Reflectance unmeasured. Same price
-D3,Device,LuckArrives aluminium foil tape 2 in x 66 ft,"Seams, band joints, base edge, sleeve tabs, top rim",1,8.99,8.99,Walmart,https://www.walmart.com/ip/20437622877,In stock; est. arrival Mon Dec 28,Same price
-D4,Device,Rust-Oleum Specialty High Heat flat Bar-B-Que Black spray 12 oz,Cup sleeve + black pad under cup,1,6.98,6.98,Home Depot,https://www.homedepot.com/p/Rust-Oleum-Specialty-12-Ounce-High-Heat-Flat-Bar-B-Que-Black-Interior-Exterior-Spray-Paint-7778830/202315061,"In stock, Sunset Hills (17); pickup or free delivery","High-heat rated (sleeve can reach ~94 °C worst case). Swapped 12-23 evening from Quick Color $2.94 (walmart.com/ip/417649875) at John's choice"
+Ref,Group,Part,Use,Qty,Unit price (USD),Total (USD),Store,Link,"Stock (checked 2026-12-29, ZIP 63026)",Notes
+D1,Device,"Pen+Gear heavyweight white poster board 22x28 in, 6-ct","Funnel bands, base, joint hoops",1,5.62,5.62,Walmart,https://www.walmart.com/ip/895808824,In stock; store delivery next day,2 sheets used; rest are spares for a practice build. Same price as 12-10
+D2,Device,TSV self-adhesive PET flexible mirror sheet 19.7x39.4 in,Reflector lining (inside of funnel + base),2,10.00,20.00,Walmart,https://www.walmart.com/ip/839386267,In stock (seller WOWParts); arrives by Sat Jan 2,Sheet 1 = 5 funnel pieces; sheet 2 = base disc + redo spares. Reflectance unmeasured. Same price
+D3,Device,LuckArrives aluminium foil tape 2 in x 66 ft,"Seams, band joints, base edge, sleeve tabs, top rim",1,8.99,8.99,Walmart,https://www.walmart.com/ip/20437622877,In stock; arrives by Mon Jan 4,Same price
+D4,Device,Rust-Oleum Specialty High Heat flat Bar-B-Que Black spray 12 oz,Cup sleeve + black pad under cup,1,8.28,8.28,Home Depot,https://www.homedepot.com/p/Rust-Oleum-Specialty-12-Ounce-High-Heat-Flat-Bar-B-Que-Black-Interior-Exterior-Spray-Paint-7778830/202315061,Page price 12-29 (was $6.98); store stock not rechecked,High-heat rated (sleeve can reach ~94 °C worst case). Swapped 12-23 evening from Quick Color $2.94 (walmart.com/ip/417649875) at John's choice
 D5,Device,Aluminium from an empty soda can,Cup sleeve (lower 4 cm of cup),1,0.00,0.00,Home,,—,OWNED (John, 2026-12-23) - take 2 cans (one spare sleeve)
-R1,Test rig,"HDX 8.5 in clamp light, 150 W max (HDX85W150)",Home lamp (metal reflector like supervisor's),1,15.98,15.98,Home Depot,https://www.homedepot.com/p/HDX-8-1-2-in-150-Watt-Incandescent-Clamp-Light-HDX85W150/333983931,"In stock, Sunset Hills (7); pickup or free delivery","Swapped 12-23 from Bayco SL-300 $23.73 (walmart.com/ip/14003467), same 8.5 in / 150 W spec"
-R2,Test rig,Feit 125R40/1 125 W R40 clear 120 V heat lamp bulb,Home bulb,1,9.98,9.98,Home Depot,https://www.homedepot.com/p/Feit-Electric-125-Watt-BR40-Clear-Reflector-E26-Heat-Lamp-Dimmable-120-Volt-Infrared-Incandescent-Light-Bulb-1-Pack-125R40-1-HDRP/312502108,"In stock, Sunset Hills (5); pickup or free delivery","Same Feit model; swapped 12-23 from Walmart $12.95 (ip/23474219). Clear/untinted per rules"
-R3,Test rig,"ThermoPro TempPro TP16W digital probe thermometer, 40 in cable (red)",Water temp during home runs (read every minute; built-in count-up timer),1,19.99,19.99,Walmart,https://www.walmart.com/ip/456438921,In stock (seller iTronics USA); est. arrival Sat Dec 26,"REPLACES black TP-16 (walmart.com/ip/606363294), OUT OF STOCK 12-23. Same TP16 probe/timer, listed as TP16W. Set to °F. Home only"
+D6,Device,"Gator 429830 sandpaper 180/220 combo, 9x11 in, 10 sheets",Scuff the can outside (220) before High Heat paint so it does not flake,1,6.82,6.82,Walmart,https://www.walmart.com/ip/229381914,In stock (sold by Walmart.com); arrives by Thu Dec 31,Added 12-29: can coating is glossy; Rust-Oleum says sand glossy metal with 180-220 grit. John has none
+R1,Test rig,"HDX 8.5 in clamp light, 150 W max (HDX85W150)",Home lamp (metal reflector like supervisor's),1,16.98,16.98,Home Depot,https://www.homedepot.com/p/HDX-8-1-2-in-150-Watt-Incandescent-Clamp-Light-HDX85W150/333983931,Page price 12-29 (was $15.98); store stock not rechecked,"Swapped 12-23 from Bayco SL-300 $23.73 (walmart.com/ip/14003467), same 8.5 in / 150 W spec"
+R2,Test rig,Feit 125R40/1 125 W R40 clear 120 V heat lamp bulb,Home bulb,1,9.98,9.98,Home Depot,https://www.homedepot.com/p/Feit-Electric-125-Watt-BR40-Clear-Reflector-E26-Heat-Lamp-Dimmable-120-Volt-Infrared-Incandescent-Light-Bulb-1-Pack-125R40-1-HDRP/312502108,Page price 12-29 unchanged; store stock not rechecked,Same Feit model; swapped 12-23 from Walmart $12.95 (ip/23474219). Clear/untinted per rules
+R3,Test rig,"ThermoPro TempPro TP16W digital probe thermometer, 40 in cable (red)",Water temp during home runs (read every minute; built-in count-up timer),1,19.99,19.99,Walmart,https://www.walmart.com/ip/456438921,In stock (seller iTronics USA); arrives by Mon Jan 4,"REPLACES black TP-16 (walmart.com/ip/606363294), OUT OF STOCK 12-23. Same TP16 probe/timer, listed as TP16W. Set to °F. Home only. Needs a AAA (John has batteries)"
 R4,Test rig,DAYBETTER 0.1 g kitchen scale,Weigh 100.0 g water,1,8.99,0.00,Walmart,https://www.walmart.com/ip/17585319053,In stock,OWNED (John, 2026-12-23) - $0; link kept for reference
-R5,Test rig,"Great Value clear plastic cups 9 oz, 100-ct",Test cups (supervisor-style),1,5.18,5.18,Walmart,https://www.walmart.com/ip/13097864793,In stock; store delivery same day,Same price
-O1,Optional,Satco 125 W clear R40 heat bulb,2nd bulb brand for bulb-shift check,1,15.77,15.77,Walmart,https://www.walmart.com/ip/50019107,"In stock; free shipping, est. Dec 30–Jan 2",Same price. Biggest prediction risk is a different bulb
-T1,Tool (owned?),Craft knife + spare blades,Cutting board,1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
-T2,Tool (owned?),Steel ruler (30 cm+) and tape measure,"Measuring, scoring",1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
-T3,Tool (owned?),Cutting mat or scrap cardboard,Protect the table,1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
-T4,Tool (owned?),Scissors,"Can aluminium, mirror film",1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
-T5,Tool (owned?),Clear tape + painter's/masking tape,"Joining templates, temporary holds, masking",1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
-T6,Tool (owned?),"Printer + Letter paper (~25 sheets), pencil, marker","Templates, sleeve pattern, notes",1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
-T7,Tool (owned?),"Old plastic card, soft cloth, work gloves",Squeegee film; handle can edges,1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
-T8,Tool (owned?),"String + nut, books/boxes, Class III calculator","Plumb line, lamp height, event math",1,0.00,0.00,Home,,—,"Assumed owned, unconfirmed"
+R5,Test rig,"Great Value clear plastic cups 9 oz, 100-ct",Test cups (supervisor-style),1,5.18,5.18,Walmart,https://www.walmart.com/ip/13097864793,In stock; store delivery next day,Same price
+O1,Optional,Satco 125 W clear R40 heat bulb,2nd bulb brand for bulb-shift check,1,15.77,15.77,Walmart,https://www.walmart.com/ip/50019107,"In stock; free shipping, arrives Jan 2–5",Same price. Biggest prediction risk is a different bulb
+T1,Tool (owned),Craft knife + spare blades,Cutting board,1,0.00,0.00,Home,,—,"OWNED (John, 2026-12-29)"
+T2,Tool (owned),Steel ruler (30 cm+) and tape measure,"Measuring, scoring",1,0.00,0.00,Home,,—,"OWNED (John, 2026-12-29)"
+T3,Tool (owned),Cutting mat or scrap cardboard,Protect the table,1,0.00,0.00,Home,,—,"OWNED (John, 2026-12-29)"
+T4,Tool (owned),Scissors,"Can aluminium, mirror film",1,0.00,0.00,Home,,—,"OWNED (John, 2026-12-29)"
+T5,Tool (owned),Clear tape + painter's/masking tape,"Joining templates, temporary holds, masking",1,0.00,0.00,Home,,—,"OWNED (John, 2026-12-29)"
+T6,Tool (owned),"Printer + Letter paper (~25 sheets), pencil, marker","Templates, sleeve pattern, notes",1,0.00,0.00,Home,,—,"OWNED (John, 2026-12-29)"
+T7,Tool (owned),"Old plastic card, soft cloth, work gloves",Squeegee film; handle can edges,1,0.00,0.00,Home,,—,"OWNED (John, 2026-12-29)"
+T8,Tool (owned),"String + nut, books/boxes, Class III calculator","Plumb line, lamp height, event math",1,0.00,0.00,Home,,—,"OWNED (John, 2026-12-29)"
 
-,,Device subtotal,,,,41.59,,,,
-,,Test rig subtotal,,,,51.13,,,,
-,,REQUIRED TOTAL (before tax/shipping),,,,92.72,,,,
-,,Total with optional bulb,,,,108.49,,,,
-,,"Prices: Walmart catalog + Home Depot (D4/R1/R2, Sunset Hills store, checked 12-23 ~7 PM), ZIP 63026, checked 2026-12-23 ~4 PM CT. Nothing bought, no cart. Third-party seller items ship separately; Walmart showed free shipping on R1/R2/O1, fees on others not quoted. Removed vs 12-10: low-temp mini glue gun (sleeve now uses fold-out tabs + foil tape). TP-16 black out of stock -> TP16W red.",,,,,,,,
+,,Device subtotal,,,,49.71,,,,
+,,Test rig subtotal,,,,52.13,,,,
+,,REQUIRED TOTAL (before tax/shipping),,,,101.84,,,,
+,,Total with optional bulb,,,,117.61,,,,
+,,"Prices: Walmart catalog (ZIP 63026) + Home Depot product pages (D4/R1/R2), checked 2026-12-29 ~10 PM CT. Nothing bought, no cart. Third-party seller items ship separately; shipping fees not quoted. 12-29 changes: clamp light +$1.00, High Heat paint +$1.30, added D6 sandpaper $6.82; tools confirmed owned. Earlier: glue gun removed, TP-16 black -> TP16W red.",,,,,,,,
