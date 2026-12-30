@@ -115,3 +115,8 @@ Asked to make it a winnable design without spending money for no benefit. Full w
 - John confirmed all tools T1–T8 owned, has AAA batteries for the TP16W, and has a lamp mount for 40–55 cm.
 - Totals: device $49.71, rig $52.13, required **$101.84**, with optional bulb $117.61. Nothing bought.
 - Still to do after parts arrive: measure a cup against the rule size; calibration runs before trusting the prediction table.
+
+## 2026-12-29 (later) — Home Depot items priced at the nearest store (John's choice)
+- Nearest Home Depot to Fenton: Sunset Hills #3007 (10890 Sunset Hills Plaza). In stock there ~10:38 PM: clamp light $15.98 (7), Feit bulb $9.98 (5), High Heat paint $6.98 (17), 3M Pro Grade 220-grit 6-pack $6.98 (37).
+- D6 sandpaper switched from Walmart-shipped Gator ($6.82) to the in-store 3M pack so it's picked up with the lamp, bulb and paint.
+- Totals: device $48.57, rig $51.13, required **$99.70**, with optional bulb $115.47. Poster board and cups also stocked at the local Walmart store; mirror, foil tape and TP16W ship (Jan 2–4). Nothing bought.
