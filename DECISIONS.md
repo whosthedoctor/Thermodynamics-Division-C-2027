@@ -107,3 +107,11 @@ Asked to make it a winnable design without spending money for no benefit. Full w
 - R2 bulb: same Feit 125R40/1 clear 120 V, $12.95 Walmart -> $9.98 Home Depot.
 - D4 paint: Quick Color $2.94 -> Rust-Oleum Specialty High Heat flat Bar-B-Que Black $6.98 (Home Depot), removes the paint-failure risk at ~94 °C worst case.
 - Totals: device $41.59, rig $51.13, required **$92.72**, with optional bulb $108.49. Amazon not checked (blocks AI agents). Home Depot has no PET mirror sheet or 22x28 poster board; those stay Walmart.
+
+## 2026-12-29 — Readiness recheck: sandpaper added, tools confirmed (John's choice)
+- Full recheck of BOM, geometry, cutting layouts, cube fit and rules: no design change.
+- Added **D6 Gator 180/220 sandpaper combo $6.82** (Walmart 229381914). The can's coating is glossy and Rust-Oleum says to scuff glossy metal with 180–220 grit before High Heat paint; manual sleeve step 6 now says to sand with 220 first. John had none.
+- Price moves (Home Depot product pages; store stock not rechecked): clamp light $15.98 -> $16.98, High Heat paint $6.98 -> $8.28. Walmart items unchanged and in stock.
+- John confirmed all tools T1–T8 owned, has AAA batteries for the TP16W, and has a lamp mount for 40–55 cm.
+- Totals: device $49.71, rig $52.13, required **$101.84**, with optional bulb $117.61. Nothing bought.
+- Still to do after parts arrive: measure a cup against the rule size; calibration runs before trusting the prediction table.
