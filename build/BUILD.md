@@ -1,13 +1,13 @@
 # Build + test plan — v2.1 3-band faceted CPC
 
-Prices: Walmart (ZIP 63026), rechecked 2026-12-29 via Walmart's catalog (Home Depot items: product-page prices). Nothing bought. See ../BOM.csv (root). Full step-by-step manual with figures: [MANUAL.md](MANUAL.md) / [Thermo_Build_Manual.pdf](Thermo_Build_Manual.pdf).
+Prices: Walmart (ZIP 63026), rechecked 2026-12-29 via Walmart's catalog (Home Depot items: Sunset Hills store). Nothing bought. See ../BOM.csv (root). Full step-by-step manual with figures: [MANUAL.md](MANUAL.md) / [Thermo_Build_Manual.pdf](Thermo_Build_Manual.pdf).
 
 | | Total |
 |---|---:|
-| Device | $49.71 |
-| Test rig | $52.13 |
-| **Required total** | **$101.84** (before tax/shipping; kitchen scale owned) |
-| + optional 2nd bulb brand | $117.61 |
+| Device | $48.57 |
+| Test rig | $51.13 |
+| **Required total** | **$99.70** (before tax/shipping; kitchen scale owned) |
+| + optional 2nd bulb brand | $115.47 |
 
 Tools owned (confirmed 2026-12-29): craft knife, steel ruler, tape measure, cutting mat, scissors, clear + painter's tape, printer (templates), plastic card, gloves, string + nut, books, calculator.
 
