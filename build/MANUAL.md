@@ -1,6 +1,6 @@
 # Thermodynamics C 2027 — Build Manual (v2.1 CPC funnel)
 
-Written 2026-12-23 for a first-time builder. Prices checked 2026-12-29 (Walmart, ZIP 63026; Home Depot product pages). Nothing has been bought.
+Written 2026-12-23 for a first-time builder. Prices checked 2026-12-29 (Walmart, ZIP 63026; Home Depot Sunset Hills store). Nothing has been bought.
 
 **What you are building:** a mirror-lined funnel (a 3-band, faceted compound parabolic concentrator) that catches the heat lamp's light over a ~29 cm opening and funnels it onto a snug black sleeve around the bottom of the supervisor's cup. No lid, no insulation, no foam, no energy source.
 
@@ -16,28 +16,28 @@ Written 2026-12-23 for a first-time builder. Prices checked 2026-12-29 (Walmart,
 
 ## 1. Parts and tools
 
-Prices from Walmart and Home Depot (D4, R1, R2), ZIP 63026, checked 2026-12-29. Links are in `BOM.csv`.
+Prices from Walmart (ZIP 63026) and the Home Depot Sunset Hills store, 10890 Sunset Hills Plaza (D4, D6, R1, R2), checked 2026-12-29. Links are in `BOM.csv`.
 
 | Ref | Part | Qty | Price | Stock 12-29 |
 |---|---|---|---|---|
 | D1 | Pen+Gear heavyweight poster board 22×28 in, 6-ct | 1 | $5.62 | In stock |
 | D2 | TSV self-adhesive PET mirror sheet 19.7×39.4 in | 2 | $20.00 | In stock, by Jan 2 |
 | D3 | LuckArrives aluminium foil tape 2 in × 66 ft | 1 | $8.99 | In stock, by Jan 4 |
-| D4 | Rust-Oleum High Heat flat black spray 12 oz (Home Depot) | 1 | $8.28 | Store stock not rechecked |
+| D4 | Rust-Oleum High Heat flat black spray 12 oz (Home Depot) | 1 | $6.98 | Sunset Hills: 17, aisle 3 |
 | D5 | Empty soda cans (aluminium) | 2 | $0 | From home |
-| D6 | Gator 180/220 grit sandpaper combo, 10 sheets | 1 | $6.82 | In stock, by Dec 31 |
-| | **Device subtotal** | | **$49.71** | |
-| R1 | HDX 8.5 in clamp light, 150 W max (Home Depot) | 1 | $16.98 | Store stock not rechecked |
-| R2 | Feit 125R40/1 125 W clear R40 heat bulb (Home Depot) | 1 | $9.98 | Store stock not rechecked |
+| D6 | 3M Pro Grade 220-grit sandpaper, 6-pack (Home Depot) | 1 | $6.98 | Sunset Hills: 37, aisle 2 |
+| | **Device subtotal** | | **$48.57** | |
+| R1 | HDX 8.5 in clamp light, 150 W max (Home Depot) | 1 | $15.98 | Sunset Hills: 7, aisle BW |
+| R2 | Feit 125R40/1 125 W clear R40 heat bulb (Home Depot) | 1 | $9.98 | Sunset Hills: 5, aisle 46 |
 | R3 | ThermoPro TempPro TP16W probe thermometer (red, needs a AAA) | 1 | $19.99 | In stock, by Jan 4 |
 | R4 | Kitchen scale (owned) | 1 | $0.00 | Owned |
 | R5 | Great Value clear 9 oz cups, 100-ct | 1 | $5.18 | In stock |
-| | **Test rig subtotal** | | **$52.13** | |
-| | **Required total (before tax/shipping)** | | **$101.84** | |
+| | **Test rig subtotal** | | **$51.13** | |
+| | **Required total (before tax/shipping)** | | **$99.70** | |
 | O1 | Optional: Satco 125 W clear R40 (2nd bulb brand) | 1 | $15.77 | In stock |
-| | **Total with optional bulb** | | **$117.61** | |
+| | **Total with optional bulb** | | **$115.47** | |
 
-Changes since the 2026-12-10 check: black TP-16 is out of stock, replaced by the red TP16W listing (same probe and timer); clamp light +$0.04; Feit bulb +$0.65; kitchen scale now owned ($0); mini glue gun removed (see step 8); clamp light and bulb moved to Home Depot (−$10.72); paint is Rust-Oleum High Heat flat black from Home Depot. 12-29: clamp light +$1.00, paint +$1.30, sandpaper added (D6) for scuffing the can before painting.
+Changes since the 2026-12-10 check: black TP-16 is out of stock, replaced by the red TP16W listing (same probe and timer); clamp light +$0.04; Feit bulb +$0.65; kitchen scale now owned ($0); mini glue gun removed (see step 8); clamp light and bulb moved to Home Depot (−$10.72); paint is Rust-Oleum High Heat flat black from Home Depot. 12-29: sandpaper added (D6) for scuffing the can before painting; Home Depot items priced at the Sunset Hills store.
 
 **Tools (owned, confirmed 2026-12-29, $0):** craft knife with fresh blades, steel ruler (30 cm or longer), tape measure, cutting mat or scrap cardboard, scissors, clear tape, painter's tape, pencil and marker, printer with ~25 sheets of Letter paper, an old plastic card (squeegee), soft cloth, work gloves, string and a nut (plumb line), books or boxes, a Class III calculator.
 
