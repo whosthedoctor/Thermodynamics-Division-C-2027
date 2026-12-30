@@ -1,15 +1,15 @@
 # Build + test plan — v2.1 3-band faceted CPC
 
-Prices: Walmart (ZIP 63026), rechecked 2026-12-23 via Walmart's catalog. Nothing bought. See ../BOM.csv (root). Full step-by-step manual with figures: [MANUAL.md](MANUAL.md) / [Thermo_Build_Manual.pdf](Thermo_Build_Manual.pdf).
+Prices: Walmart (ZIP 63026), rechecked 2026-12-29 via Walmart's catalog (Home Depot items: product-page prices). Nothing bought. See ../BOM.csv (root). Full step-by-step manual with figures: [MANUAL.md](MANUAL.md) / [Thermo_Build_Manual.pdf](Thermo_Build_Manual.pdf).
 
 | | Total |
 |---|---:|
-| Device | $41.59 |
-| Test rig | $51.13 |
-| **Required total** | **$92.72** (before tax/shipping; kitchen scale owned) |
-| + optional 2nd bulb brand | $108.49 |
+| Device | $49.71 |
+| Test rig | $52.13 |
+| **Required total** | **$101.84** (before tax/shipping; kitchen scale owned) |
+| + optional 2nd bulb brand | $117.61 |
 
-Tools assumed owned (unconfirmed): craft knife, steel ruler, tape measure, cutting mat, scissors, clear + painter's tape, printer (templates), plastic card, gloves, string + nut, books, calculator.
+Tools owned (confirmed 2026-12-29): craft knife, steel ruler, tape measure, cutting mat, scissors, clear + painter's tape, printer (templates), plastic card, gloves, string + nut, books, calculator.
 
 ## Build (~5-6 h hands-on + overnight paint, estimate; detail in MANUAL.md)
 1. Print `cpc-v2.1-templates-letter.pdf` at **Actual size**. Measure the 10 cm bar. Tape pages together, cut out 5 paper patterns.
