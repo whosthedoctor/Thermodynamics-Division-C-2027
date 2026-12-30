@@ -29,13 +29,13 @@ Device for the build portion of Science Olympiad **Thermodynamics C (2027)**: a 
 | Pen+Gear heavyweight poster board, 6-pack | Buy | $5.62 | [Walmart](https://www.walmart.com/ip/895808824) |
 | TSV PET mirror sheet ×2 | Buy | $20.00 | [Walmart](https://www.walmart.com/ip/839386267) |
 | LuckArrives aluminium foil tape 2 in | Buy | $8.99 | [Walmart](https://www.walmart.com/ip/20437622877) |
-| Rust-Oleum High Heat flat black 12 oz | Buy | $8.28 | [Home Depot](https://www.homedepot.com/p/Rust-Oleum-Specialty-12-Ounce-High-Heat-Flat-Bar-B-Que-Black-Interior-Exterior-Spray-Paint-7778830/202315061) |
-| HDX 8.5 in 150 W clamp light | Buy | $16.98 | [Home Depot](https://www.homedepot.com/p/HDX-8-1-2-in-150-Watt-Incandescent-Clamp-Light-HDX85W150/333983931) |
+| Rust-Oleum High Heat flat black 12 oz | Buy | $6.98 | [Home Depot](https://www.homedepot.com/p/Rust-Oleum-Specialty-12-Ounce-High-Heat-Flat-Bar-B-Que-Black-Interior-Exterior-Spray-Paint-7778830/202315061) |
+| HDX 8.5 in 150 W clamp light | Buy | $15.98 | [Home Depot](https://www.homedepot.com/p/HDX-8-1-2-in-150-Watt-Incandescent-Clamp-Light-HDX85W150/333983931) |
 | Feit 125R40/1 125 W clear heat bulb | Buy | $9.98 | [Home Depot](https://www.homedepot.com/p/Feit-Electric-125-Watt-BR40-Clear-Reflector-E26-Heat-Lamp-Dimmable-120-Volt-Infrared-Incandescent-Light-Bulb-1-Pack-125R40-1-HDRP/312502108) |
 | TempPro TP16W probe thermometer | Buy | $19.99 | [Walmart](https://www.walmart.com/ip/456438921) |
 | Great Value 9 oz clear cups, 100 ct | Buy | $5.18 | [Walmart](https://www.walmart.com/ip/13097864793) |
-| Gator 180/220 grit sandpaper combo (scuff the can before painting) | Buy | $6.82 | [Walmart](https://www.walmart.com/ip/229381914) |
-| **Total to buy** | | **$101.84** before tax/shipping | |
+| 3M Pro Grade 220-grit sandpaper 6-pack (scuff the can before painting) | Buy | $6.98 | [Home Depot](https://www.homedepot.com/p/3M-Pro-Grade-Precision-3-2-3-in-x-9-in-Fine-220-Grit-Sheet-Sandpaper-6-Pack-SHTR220-PGP-6T/313353716) |
+| **Total to buy** | | **$99.70** before tax/shipping | |
 | Optional: Satco 125 W R40 (2nd bulb brand) | Optional | +$15.77 | [Walmart](https://www.walmart.com/ip/50019107) |
 
 Hand tools (craft knife, ruler, tape, printer, etc.) are owned (confirmed 2026-12-29); see the manual's tool list.
@@ -44,7 +44,7 @@ Hand tools (craft knife, ruler, tape, printer, etc.) are owned (confirmed 2026-1
 - Build manual (step by step, figures): [build/Thermo_Build_Manual.pdf](build/Thermo_Build_Manual.pdf) · source [build/MANUAL.md](build/MANUAL.md)
 - Build + test plan summary: [build/BUILD.md](build/BUILD.md)
 - Templates (print at Actual size): [build/cpc-v2.1-templates-letter.pdf](build/cpc-v2.1-templates-letter.pdf)
-- Bill of materials: [BOM.csv](BOM.csv) — **$101.84 required** before tax/shipping ($117.61 with optional 2nd bulb). Walmart + Home Depot (lamp, bulb, paint), ZIP 63026, checked 2026-12-29; kitchen scale and tools owned.
+- Bill of materials: [BOM.csv](BOM.csv) — **$99.70 required** before tax/shipping ($115.47 with optional 2nd bulb). Walmart + Home Depot Sunset Hills store (lamp, bulb, paint, sandpaper), ZIP 63026, checked 2026-12-29; kitchen scale and tools owned.
 - Calibration + prediction workbook: [prediction/Thermo-C-2027-Calibration-Prediction.xlsx](prediction/Thermo-C-2027-Calibration-Prediction.xlsx)
 - Competitive review (what was changed to score more): [docs/COMPETITIVE-REVIEW.md](docs/COMPETITIVE-REVIEW.md)
 - Concept + design comparison: [docs/CONCEPT.md](docs/CONCEPT.md) · feasibility review: [docs/FEASIBILITY.md](docs/FEASIBILITY.md) · sim write-up: [docs/SIM-V1.md](docs/SIM-V1.md)
