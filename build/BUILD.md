@@ -5,9 +5,8 @@ Prices: Walmart (ZIP 63026), rechecked 2026-12-29 via Walmart's catalog (Home De
 | | Total |
 |---|---:|
 | Device | $48.57 |
-| Test rig | $51.13 |
-| **Required total** | **$99.70** (before tax/shipping; kitchen scale owned) |
-| + optional 2nd bulb brand | $115.47 |
+| Test rig | $31.14 |
+| **Required total** | **$79.71** (before tax/shipping; kitchen scale and probe thermometer owned) |
 
 Tools owned (confirmed 2026-12-29): craft knife, steel ruler, tape measure, cutting mat, scissors, clear + painter's tape, printer (templates), plastic card, gloves, string + nut, books, calculator.
 
@@ -28,11 +27,10 @@ Tools owned (confirmed 2026-12-29): craft knife, steel ruler, tape measure, cutt
 
 ## Calibration runs
 - 100.0 g water (scale) at room temp, test cup into the sleeve, everything at room temp first.
-- **Probe runs (12):** TP16W probe tip at the cup centre ~1 cm below the surface (where the supervisor measures; not touching the cup), display + cable outside the funnel, start its count-up timer with the lamp, 15 min. Write down the reading at minutes 10/11/12/13/14/15 (°F, convert later) -> 6 rows in the workbook's Runs tab. 3 runs at each of 40/45/50/55 cm.
+- **Probe runs (12):** Probe tip at the cup centre ~1 cm below the surface (where the supervisor measures; not touching the cup), display + cable outside the funnel, start a timer (phone/stopwatch) with the lamp, 15 min. Write down the reading at minutes 10/11/12/13/14/15 (°F, convert later) -> 6 rows in the workbook's Runs tab. 3 runs at each of 40/45/50/55 cm.
 - **No-probe runs (2-3):** 10 and 15 min at 50 cm, lift cup out, **no stirring** (supervisor reads the top layer unstirred), read at ~1 cm deep at centre within 1 min, then a ~2.5 cm "deep" reading in Notes. Difference vs probe runs = probe offset.
 - Cool down between runs: fresh water, device back to room temp (~10 min; check by hand/probe).
 - One 15-min run at 40 cm: check rim/film for scorching or warping, and the sleeve paint (no smell/blistering).
-- Optional: repeat 2-3 cells with the 2nd bulb brand to see the bulb shift.
 
 ## Event kit
 Device + spares (mirror film scrap, foil tape, spare sleeve), printed Table + Prediction worksheet, calculator (Class III), pencil. No phone. Device must be at room temp at impound.
