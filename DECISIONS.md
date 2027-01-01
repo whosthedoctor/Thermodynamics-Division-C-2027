@@ -120,3 +120,8 @@ Asked to make it a winnable design without spending money for no benefit. Full w
 - Nearest Home Depot to Fenton: Sunset Hills #3007 (10890 Sunset Hills Plaza). In stock there ~10:38 PM: clamp light $15.98 (7), Feit bulb $9.98 (5), High Heat paint $6.98 (17), 3M Pro Grade 220-grit 6-pack $6.98 (37).
 - D6 sandpaper switched from Walmart-shipped Gator ($6.82) to the in-store 3M pack so it's picked up with the lamp, bulb and paint.
 - Totals: device $48.57, rig $51.13, required **$99.70**, with optional bulb $115.47. Poster board and cups also stocked at the local Walmart store; mirror, foil tape and TP16W ship (Jan 2–4). Nothing bought.
+
+## 2027-01-01 — Probe thermometer owned, 2nd bulb dropped (John's choice)
+- John already has a probe thermometer, so the TP16W (R3, $19.99) is $0. It must read to 0.1° and sit at the cup centre ~1 cm below the surface.
+- John doesn't want the optional Satco 2nd bulb (O1, $15.77); removed. The home Feit bulb is the only calibration bulb, so a different supervisor bulb stays the biggest prediction risk.
+- Totals: device $48.57, rig $31.14, required **$79.71** before tax/shipping. Nothing bought.
