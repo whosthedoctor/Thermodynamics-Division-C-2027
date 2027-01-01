@@ -7,10 +7,9 @@ D5,Device,Aluminium from an empty soda can,Cup sleeve (lower 4 cm of cup),1,0.00
 D6,Device,"3M Pro Grade Precision 220-grit sheet sandpaper 3-2/3 x 9 in, 6-pack (SHTR220-PGP-6T)",Scuff the can outside (220) before High Heat paint so it does not flake,1,6.98,6.98,Home Depot,https://www.homedepot.com/p/3M-Pro-Grade-Precision-3-2-3-in-x-9-in-Fine-220-Grit-Sheet-Sandpaper-6-Pack-SHTR220-PGP-6T/313353716,"Sunset Hills #3007: 37 in stock, aisle 02 bay 013 (12-29 ~10:38 PM)","Added 12-29: can coating is glossy; Rust-Oleum says sand glossy metal with 180-220 grit. In-store pickup with lamp/bulb/paint (was Walmart-shipped Gator 180/220 $6.82, walmart.com/ip/229381914)"
 R1,Test rig,"HDX 8.5 in clamp light, 150 W max (HDX85W150)",Home lamp (metal reflector like supervisor's),1,15.98,15.98,Home Depot,https://www.homedepot.com/p/HDX-8-1-2-in-150-Watt-Incandescent-Clamp-Light-HDX85W150/333983931,"Sunset Hills #3007: 7 in stock, aisle BW bay 039 (12-29 ~10:38 PM)","Swapped 12-23 from Bayco SL-300 $23.73 (walmart.com/ip/14003467), same 8.5 in / 150 W spec"
 R2,Test rig,Feit 125R40/1 125 W R40 clear 120 V heat lamp bulb,Home bulb,1,9.98,9.98,Home Depot,https://www.homedepot.com/p/Feit-Electric-125-Watt-BR40-Clear-Reflector-E26-Heat-Lamp-Dimmable-120-Volt-Infrared-Incandescent-Light-Bulb-1-Pack-125R40-1-HDRP/312502108,"Sunset Hills #3007: 5 in stock, aisle 46 bay 013 (12-29 ~10:38 PM)",Same Feit model; swapped 12-23 from Walmart $12.95 (ip/23474219). Clear/untinted per rules
-R3,Test rig,"ThermoPro TempPro TP16W digital probe thermometer, 40 in cable (red)",Water temp during home runs (read every minute; built-in count-up timer),1,19.99,19.99,Walmart,https://www.walmart.com/ip/456438921,In stock (seller iTronics USA); arrives by Mon Jan 4,"REPLACES black TP-16 (walmart.com/ip/606363294), OUT OF STOCK 12-23. Same TP16 probe/timer, listed as TP16W. Set to °F. Home only. Needs a AAA (John has batteries)"
+R3,Test rig,Probe thermometer (John's own),"Water temp during home runs (read every minute; time with phone/stopwatch)",1,0.00,0.00,Home,,—,"OWNED (John, 2027-01-01). Must read to 0.1°; probe tip at cup centre ~1 cm below surface. Home only. Replaces the TP16W ($19.99)"
 R4,Test rig,DAYBETTER 0.1 g kitchen scale,Weigh 100.0 g water,1,8.99,0.00,Walmart,https://www.walmart.com/ip/17585319053,In stock,OWNED (John, 2026-12-23) - $0; link kept for reference
 R5,Test rig,"Great Value clear plastic cups 9 oz, 100-ct",Test cups (supervisor-style),1,5.18,5.18,Walmart,https://www.walmart.com/ip/13097864793,In stock; store delivery next day; also stocked at local Walmart store,Same price
-O1,Optional,Satco 125 W clear R40 heat bulb,2nd bulb brand for bulb-shift check,1,15.77,15.77,Walmart,https://www.walmart.com/ip/50019107,"In stock; free shipping, arrives Jan 2–5",Same price. Biggest prediction risk is a different bulb
 T1,Tool (owned),Craft knife + spare blades,Cutting board,1,0.00,0.00,Home,,—,"OWNED (John, 2026-12-29)"
 T2,Tool (owned),Steel ruler (30 cm+) and tape measure,"Measuring, scoring",1,0.00,0.00,Home,,—,"OWNED (John, 2026-12-29)"
 T3,Tool (owned),Cutting mat or scrap cardboard,Protect the table,1,0.00,0.00,Home,,—,"OWNED (John, 2026-12-29)"
@@ -21,7 +20,6 @@ T7,Tool (owned),"Old plastic card, soft cloth, work gloves",Squeegee film; handl
 T8,Tool (owned),"String + nut, books/boxes, Class III calculator","Plumb line, lamp height, event math",1,0.00,0.00,Home,,—,"OWNED (John, 2026-12-29)"
 
 ,,Device subtotal,,,,48.57,,,,
-,,Test rig subtotal,,,,51.13,,,,
-,,REQUIRED TOTAL (before tax/shipping),,,,99.70,,,,
-,,Total with optional bulb,,,,115.47,,,,
-,,"Prices: Walmart catalog (ZIP 63026) and Home Depot Sunset Hills #3007 store (10890 Sunset Hills Plaza, nearest to Fenton) for D4/D6/R1/R2, checked 2026-12-29 ~10:38 PM CT. Nothing bought, no cart. Walmart third-party items ship separately; shipping fees not quoted. 12-29: added D6 sandpaper, tools confirmed owned. Earlier: glue gun removed, TP-16 black -> TP16W red.",,,,,,,,
+,,Test rig subtotal,,,,31.14,,,,
+,,REQUIRED TOTAL (before tax/shipping),,,,79.71,,,,
+,,"Prices: Walmart catalog (ZIP 63026) and Home Depot Sunset Hills #3007 store (10890 Sunset Hills Plaza, nearest to Fenton) for D4/D6/R1/R2, checked 2026-12-29 ~10:38 PM CT. Nothing bought, no cart. 2027-01-01: probe thermometer owned (TP16W dropped), optional 2nd bulb removed (John). Walmart third-party items ship separately; shipping fees not quoted. 12-29: added D6 sandpaper, tools confirmed owned. Earlier: glue gun removed, TP-16 black -> TP16W red.",,,,,,,,
