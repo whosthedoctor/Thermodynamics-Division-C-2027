@@ -29,15 +29,13 @@ Prices from Walmart (ZIP 63026) and the Home Depot Sunset Hills store, 10890 Sun
 | | **Device subtotal** | | **$48.57** | |
 | R1 | HDX 8.5 in clamp light, 150 W max (Home Depot) | 1 | $15.98 | Sunset Hills: 7, aisle BW |
 | R2 | Feit 125R40/1 125 W clear R40 heat bulb (Home Depot) | 1 | $9.98 | Sunset Hills: 5, aisle 46 |
-| R3 | ThermoPro TempPro TP16W probe thermometer (red, needs a AAA) | 1 | $19.99 | In stock, by Jan 4 |
+| R3 | Probe thermometer (owned, reads to 0.1°) | 1 | $0.00 | Owned |
 | R4 | Kitchen scale (owned) | 1 | $0.00 | Owned |
 | R5 | Great Value clear 9 oz cups, 100-ct | 1 | $5.18 | In stock |
-| | **Test rig subtotal** | | **$51.13** | |
-| | **Required total (before tax/shipping)** | | **$99.70** | |
-| O1 | Optional: Satco 125 W clear R40 (2nd bulb brand) | 1 | $15.77 | In stock |
-| | **Total with optional bulb** | | **$115.47** | |
+| | **Test rig subtotal** | | **$31.14** | |
+| | **Required total (before tax/shipping)** | | **$79.71** | |
 
-Changes since the 2026-12-10 check: black TP-16 is out of stock, replaced by the red TP16W listing (same probe and timer); clamp light +$0.04; Feit bulb +$0.65; kitchen scale now owned ($0); mini glue gun removed (see step 8); clamp light and bulb moved to Home Depot (−$10.72); paint is Rust-Oleum High Heat flat black from Home Depot. 12-29: sandpaper added (D6) for scuffing the can before painting; Home Depot items priced at the Sunset Hills store.
+Changes since the 2026-12-10 check: black TP-16 is out of stock, replaced by the red TP16W listing (same probe and timer); clamp light +$0.04; Feit bulb +$0.65; kitchen scale now owned ($0); mini glue gun removed (see step 8); clamp light and bulb moved to Home Depot (−$10.72); paint is Rust-Oleum High Heat flat black from Home Depot. 12-29: sandpaper added (D6) for scuffing the can before painting; Home Depot items priced at the Sunset Hills store. 2027-01-01: John's own probe thermometer replaces the TP16W; optional 2nd bulb removed.
 
 **Tools (owned, confirmed 2026-12-29, $0):** craft knife with fresh blades, steel ruler (30 cm or longer), tape measure, cutting mat or scrap cardboard, scissors, clear tape, painter's tape, pencil and marker, printer with ~25 sheets of Letter paper, an old plastic card (squeegee), soft cloth, work gloves, string and a nut (plumb line), books or boxes, a Class III calculator.
 
@@ -162,7 +160,7 @@ If anything measures 30.0 or more, trim it now. A construction violation multipl
 
 - [ ] **No polystyrene anywhere:** no Styrofoam, no "6"/PS plastic, **no foam board** (it has a polystyrene core). Missouri bans it. Poster board is paper: OK.
 - [ ] No asbestos, mineral wool or fiberglass (hazardous → no device testing at all).
-- [ ] No thermometers or probes in the device. The TP16W is home-only and stays out of the impound box.
+- [ ] No thermometers or probes in the device. The probe thermometer is home-only and stays out of the impound box.
 - [ ] No commercial thermos, cooler or vacuum container.
 - [ ] **No energy sources:** no batteries, electronics, heaters or chemical reactions. Violation → TS and PS = 0.
 - [ ] The supervisor's 9 oz cup inserts and removes freely, and nothing touches the water. Nothing is added to the water.
@@ -192,8 +190,8 @@ If anything measures 30.0 or more, trim it now. A construction violation multipl
 
 1. Start everything at room temperature (device, cup, water). Wait ~10 min between runs and use fresh water each time.
 2. Put a dry test cup on the scale, tare, and pour exactly **100.0 g** of room-temperature water.
-3. Put the cup in the sleeve. Note the start temperature (TP16W, **°F**) and room temperature.
-4. **Probe runs:** hang the TP16W probe tip at the **centre of the cup, about 1 cm below the water surface** (where the supervisor will measure), not touching the cup; run the cable out over the rim. Tape the cable to the lamp stand or a book outside the funnel so the depth doesn't change. Start the TP16W **count-up timer** when you switch on the lamp. Don't touch anything.
+3. Put the cup in the sleeve. Note the start temperature (probe thermometer, **°F**) and room temperature.
+4. **Probe runs:** hang the probe tip at the **centre of the cup, about 1 cm below the water surface** (where the supervisor will measure), not touching the cup; run the cable out over the rim. Tape the cable to the lamp stand or a book outside the funnel so the depth doesn't change. Start a **timer** (phone or stopwatch) when you switch on the lamp. Don't touch anything.
 5. Write down the reading at minutes **10, 11, 12, 13, 14 and 15**, then switch off the lamp.
 
 **Run plan:**
@@ -207,7 +205,6 @@ If anything measures 30.0 or more, trim it now. A construction violation multipl
 
 - **No-probe runs:** no probe in the water during heating, like the event. At 10 (or 15) min switch off, lift the cup out and set it beside the device. **Don't stir or swirl** (the supervisor won't). Put the probe tip at the centre, ~1 cm deep, and read when it settles, within 1 minute. Write that in the minute column. Then push the tip to ~2.5 cm deep and write that reading in **Notes** as "deep". These measure how much the probe changes the result, and how much warmer the top is than the middle.
 - One of the 40 cm runs: look for scorched board, lifting film or soft tape after 15 min. Also check the **sleeve paint**: no smell, blistering, stickiness or shiny spots. (The model puts the snug sleeve at ~85–95 °C in that worst case; the high-heat paint is rated for it. A little smell on the first hot run is the paint curing.)
-- Optional: repeat 2–3 cells with the Satco bulb to see how much a different bulb shifts the gain.
 
 ## 14. Use the prediction workbook
 
